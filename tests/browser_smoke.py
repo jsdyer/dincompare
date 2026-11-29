@@ -30,6 +30,19 @@ def main():
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
+                page.wait_for_function("document.querySelector('#coverage-message').textContent.includes('Showing the captured')")
+                assert 'Special Authority required' in page.locator('#coverage-result').inner_text()
+                assert 'Limited Use' in page.locator('#coverage-result').inner_text()
+                page.locator('#coverage-query').fill('Jardiance')
+                page.locator('#coverage-form button').click()
+                page.locator('#coverage-hits button').first.click()
+                page.wait_for_function("document.querySelector('#coverage-query').value.length===8")
+                assert 'JARDIANCE' in page.locator('#coverage-result').inner_text().upper()
+                with page.expect_download() as coverage_export: page.locator('#coverage-export').click()
+                assert coverage_export.value.suggested_filename.endswith('.json')
+                page.locator('#coverage-query').fill('00000000')
+                page.locator('#coverage-form button').click()
+                assert 'not a coverage decision' in page.locator('#coverage-result').inner_text()
                 import json
                 fixtures = {
                     'drugproduct': [{'drug_code':2049,'drug_identification_number':'00326925','brand_name':'Example <img src=x onerror=alert(1)>','company_name':'Test company','class_name':'Human','last_update_date':'2026-01-01'}],

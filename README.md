@@ -1,16 +1,16 @@
 # DIN Compare
 
-Search Health Canada's Drug Product Database by an eight-digit DIN or brand name and compare up to three official product records. No API key, Worker API handler, database or scheduled collector is needed.
+Search Health Canada's Drug Product Database by an eight-digit DIN or brand name and compare up to three official product records. Also search dated BC and Ontario formulary snapshots by DIN or name. No API key or Worker API handler is needed.
 
 <!-- coolcode:guide -->
-Keep leading zeros when entering a DIN. Search a brand name or exact DIN, choose a status and refine returned products by company or class. Add products to compare ingredients and strengths, dosage forms, administration routes, company and status. Open the official record for available monographs. Searches go directly to Health Canada; nothing is saved locally unless you explicitly export a comparison. Matching fields do not establish interchangeability, suitable treatment, dosage equivalence, retail price or pharmacy stock.
+Search a medication or eight-digit DIN across captured BC and Ontario formulary records. Keep plan membership separate from listing: BC preserves each active plan row, Special Authority/non-benefit labels and source limits; Ontario preserves its Limited Use and therapeutic-note flags with official criteria links. Every result shows source editions and retrieval date. Local saved searches, JSON exports, share links and eight real DIN guide pages sit alongside the original live Health Canada product comparison. Matching ingredients do not establish interchangeability or treatment suitability.
 <!-- /coolcode:guide -->
 
 ## Sources and privacy
 
 The [official DPD API](https://health-products.canada.ca/api/documentation/dpd-documentation-en.html) supports cross-origin browser requests. Queries use `drugproduct` with `din` or `brandname`, plus the selected `status`. Choosing a product retrieves `activeingredient`, `form`, `route` and `status` by drug code. API schema responses can be either arrays or single objects; both are handled. Missing data and partial detail failures remain visible. Each selected record has a retrieval time; source `last_update_date` is not a complete change log. The [DPD information page](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) explains its coverage.
 
-Queries are sent only on submit, directly to `health-products.canada.ca`; detail calls are sequential. A five-minute in-memory cache avoids duplicates. There is no localStorage, URL query state, third-party search logging or persistent saved health history. The standard CoolCode tool counter receives the tool ID only. Exported JSON contains selected product records, not a user's medical history.
+Queries are sent only on submit, directly to `health-products.canada.ca`; detail calls are sequential. A five-minute in-memory cache avoids duplicates. There is no localStorage or persistent saved health history. The provincial selection is included in a shareable DIN URL; saved-formulary name searches stay local. Live DPD queries are sent to Health Canada only on submit. The standard CoolCode tool counter receives the tool ID only. Exported JSON contains selected product records, not a user's medical history.
 
 ## Expand or customize
 
@@ -20,4 +20,14 @@ Edit `config/settings.json`, then mirror its reviewed defaults into `web/setting
 
 Run `node --test tests/*.test.mjs`, `python3 -m unittest discover -s tests -v`, `python3 scripts/build.py`. Browser tests intercept only their own test-page API requests with isolated fixtures, verifying single-object responses, missing details, hostile names, comparison and mobile layout. Published code contains no mock records. Live API requests were separately verified for DIN 00326925 and brand search.
 
-Successful main builds deploy with GitHub Pages Actions. No refresh guard or watchdog target is applicable because each search uses the live source. Data is under the [Open Government Licence](https://open.canada.ca/en/open-government-licence-canada).
+Successful main builds deploy with GitHub Pages Actions. The provincial snapshots refresh weekly with a separate schedule guard and independent CoolCode watchdog freshness probe. Live DPD queries remain on demand. Data is under the [Open Government Licence](https://open.canada.ca/en/open-government-licence-canada).
+
+## Provincial source capture
+
+`python3 scripts/coverage_refresh.py` downloads [BC PharmaCare data](https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/pharmacare/health-industry-professionals/downloadable-drug-data-files), the official [Ontario formulary search](https://www.formulary.health.gov.on.ca/formulary/), and DPD identifier records. No API keys. BC plan records are filtered by the file edition date, preserving every effective plan row and source end-date codes. `SA` requires Special Authority; `NB` is a non-benefit record. Other plans do not establish your eligibility. Quantity limits are not dosing advice. Source prices are omitted because they are not patient costs.
+
+Ontario uses read-only generic-prefix searches a–z and 0–9 (two concurrent requests), validates reported result counts and preserves official restriction links. Its site-declared effective edition is separate from the retrieval date. The main XML download endpoint was unavailable, so this release accurately labels the working public-search snapshot rather than claiming full XML/EAP coverage. Both provinces' identifiers are joined only against Health Canada's real DINs; unmatched provincial PINs/NPNs are excluded. A missing match is never a non-coverage decision.
+
+`web/coverage-config.json` selects the default DIN and eight medication guides. Search is available across the complete captured index, beyond these examples. Each guide identifies one exact DIN and does not imply that all strengths or brands have the same listing. Add a medication guide only after verifying a real captured match. Stable DIN-prefix files keep refresh diffs manageable. For local debugging only, `COOLCODE_CAPTURE_CACHE` can point to a temporary source-response cache; scheduled production collection does not set it.
+
+The build remains offline. Failed schema checks, source fetches or tests leave the existing deployment intact. To publish: refresh, run Python/Node tests and `scripts/build.py`, then push to main. GitHub runs browser checks and deploys Pages. Commit both author and committer as `911357+jsdyer@users.noreply.github.com`; preserve valid GitHub authorization and the Actions bot identity. No ZIP handoff.

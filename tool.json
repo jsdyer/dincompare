@@ -1,14 +1,17 @@
 {
   "id": "dincompare",
   "title": "DIN Compare",
-  "description": "Find Canadian drug products by DIN or name and compare official ingredient, strength, form and status information.",
+  "description": "Search BC and Ontario drug formulary listings by DIN or medication, then compare official Health Canada product details.",
   "category": "field-kit",
   "tags": [
     "health",
     "Canada",
     "drugs",
     "DIN",
-    "reference"
+    "reference",
+    "formulary",
+    "Ontario",
+    "British Columbia"
   ],
   "icon": "hand-heart",
   "url": "/dincompare/",
@@ -16,7 +19,7 @@
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "live",
-    "detail": "Live product, ingredient, form, route and status information from Health Canada\u2019s Drug Product Database."
+    "mode": "mixed",
+    "detail": "Dated BC and Ontario formulary records with plan/restriction flags, plus live Health Canada product details; listing is separate from personal eligibility."
   }
 }

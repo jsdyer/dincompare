@@ -1,0 +1,3 @@
+import test from'node:test';import assert from'node:assert/strict';import{findProducts,planLabel,validateDin}from'../web/coverage-model.mjs';
+test('preserve leading-zero DIN and support medicines beyond default presets',()=>{assert.equal(validateDin('00000001'),'00000001');assert.throws(()=>validateDin('123'));assert.equal(findProducts([{din:'00000001',brand:'New Drug',generic:'new',company:'X'}],'new')[0].din,'00000001')});
+test('a listed plan does not become a personal coverage verdict',()=>{assert.equal(planLabel({plan:'SA'}),'Special Authority required');assert.equal(planLabel({plan:'NB'}),'Non-benefit record');assert.match(planLabel({plan:'C',plan_description:'Income assistance'}),/Plan record present/)});
