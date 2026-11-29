@@ -1,5 +1,7 @@
 {
-  "checked_at": "2026-11-29T16:58:37.037591+00:00",
+  "checked_at": "2026-11-29T17:11:58.054776+00:00",
+  "bc_checked_at": "2026-11-29T17:11:58.054776+00:00",
+  "on_checked_at": "2026-11-29T16:58:37.037591+00:00",
   "record_count": 39776,
   "bc_edition": "2026-11-17",
   "on_edition": "2026-10-30",
@@ -47,5 +49,6 @@
     "5503d96d6d792e4703351bb235c8faf056a1d1821b7845b4ebc57776bc462a6f",
     "802fef5c85388ffbeab4e4e647f7ae4b4dc507e84deca1c46e04028acf07e90c",
     "40e1a6955bc6631b86bf12b9fb15eef0e815a4de6b60f3eb237928b6a230d3fe"
-  ]
+  ],
+  "on_refresh": "Retained dated snapshot. Automated Ontario retrieval is paused because its search presented a CAPTCHA to GitHub Actions; use the official site for newer listings."
 }

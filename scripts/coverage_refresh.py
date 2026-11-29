@@ -1,7 +1,5 @@
 """Capture BC plan rows and Ontario public formulary search listings; never infer eligibility."""
-import os
-import csv,datetime as dt,hashlib,io,json,re,string,urllib.request,zipfile
-from concurrent.futures import ThreadPoolExecutor
+import csv,datetime as dt,hashlib,io,json,re,urllib.request,zipfile
 from html import unescape
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -9,12 +7,8 @@ BC='https://www.health.gov.bc.ca/pharmacare/outgoing/pddf.zip'
 ON='https://www.formulary.health.gov.on.ca/formulary/'
 DPD='https://health-products.canada.ca/api/drug/drugproduct/?lang=en&type=json'
 def fetch(url):
-    cache_dir=os.environ.get('COOLCODE_CAPTURE_CACHE')
-    path=Path(cache_dir)/(hashlib.sha256(url.encode()).hexdigest()+'.bin')if cache_dir else None
-    if path and path.exists():return path.read_bytes()
     request=urllib.request.Request(url,headers={'User-Agent':'CoolCode DINCompare public formulary snapshot; https://coolcode.ca/dincompare/'})
     with urllib.request.urlopen(request,timeout=120)as response:data=response.read()
-    if path:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
     return data
 def clean(text):return re.sub(r'\s+',' ',unescape(re.sub('<[^>]+>',' ',text))).strip()
 def parse_ontario(html):
@@ -64,32 +58,23 @@ def main():
         names=[n for n in archive.namelist()if re.fullmatch(r'pddf_\d{4}_\d{2}_\d{2}\.csv',n)]
         if len(names)!=1:raise ValueError('Unexpected BC archive')
         edition=names[0][5:15].replace('_','-');bc,excluded_bc=parse_bc(archive.read(names[0]).decode('utf-8-sig'),edition,valid)
-    home=fetch(ON).decode();m=re.search(r'(?i)effective\s*(?:date|from)?\s*:?\s*(?:<[^>]+>\s*)*([A-Za-z]+\s+\d{1,2},?\s+\d{4})',home)
-    if not m:raise ValueError('Ontario edition not identifiable')
-    on_edition=dt.datetime.strptime(m[1].replace(',',''),'%B %d %Y').date().isoformat()
-    prefixes=list(string.ascii_lowercase+string.digits)
-    def collect(prefix):
-        url=ON+'results.xhtml?q='+prefix+'&s=true&type=1';raw=fetch(url)
-        try:rows=parse_ontario(raw.decode())
-        except ValueError as error:raise ValueError('Ontario prefix '+prefix+': '+str(error))from error
-        return rows,hashlib.sha256(raw).hexdigest()
-    on={};hashes=[];excluded_on=set()
-    with ThreadPoolExecutor(max_workers=2)as pool:
-        for rows,digest in pool.map(collect,prefixes):
-            hashes.append(digest)
-            for row in rows:
-                din=row.pop('din')
-                if din not in valid:excluded_on.add(din);continue
-                if din in on and on[din]!=row:raise ValueError('Conflicting Ontario DIN rows')
-                on[din]=row
-    if len(on)<1000:raise ValueError('Ontario capture unexpectedly small')
-    records={din:dict(din=din,brand=valid[din]['brand_name'],company=valid[din]['company_name'],drug_code=valid[din]['drug_code'],bc=bc.get(din,[]),on=on.get(din))for din in sorted(set(bc)|set(on))}
+    # Ontario's search challenged GitHub Actions with a CAPTCHA. Keep the verified
+    # prior snapshot; do not retry, rotate networks, or advance its retrieval date.
+    snapshot=json.loads((ROOT/'data/ontario-snapshot.json').read_text())
+    on={din:row['on']for din,row in snapshot['records'].items()}
+    if len(on)<1000 or any(not re.fullmatch(r'\d{8}',din)for din in on):raise ValueError('Invalid reviewed Ontario snapshot')
+    records={}
+    for din in sorted(set(bc)|set(on)):
+        if din in valid:
+            product=valid[din];identity=dict(din=din,brand=product['brand_name'],company=product['company_name'],drug_code=product['drug_code'])
+        else:identity={k:v for k,v in snapshot['records'][din].items()if k!='on'}
+        records[din]=dict(**identity,bc=bc.get(din,[]),on=on.get(din))
     data=ROOT/'web/data/coverage';data.mkdir(parents=True,exist_ok=True)
     # Stable DIN-prefix shards avoid changing one enormous file on each refresh.
     for prefix in sorted({din[:3]for din in records}):
         (data/(prefix+'.json')).write_text(json.dumps({din:r for din,r in records.items()if din.startswith(prefix)},ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     index=[dict(din=din,brand=r['brand'],company=r['company'],generic='; '.join(sorted({x['generic']for x in r['bc']}|({r['on']['generic']}if r['on']else set()))))for din,r in records.items()]
     (data/'index.json').write_text(json.dumps(index,ensure_ascii=False,separators=(',',':'))+'\n')
-    status=dict(checked_at=now,record_count=len(records),bc_edition=edition,on_edition=on_edition,bc_dins=len(bc),on_dins=len(on),bc_non_din_rows_excluded=excluded_bc,on_non_dins_excluded=len(excluded_on),dpd_product_count=len(products),bc_sha256=hashlib.sha256(zipped).hexdigest(),on_prefixes='a–z, 0–9',on_results_sha256=hashes)
+    status=dict(checked_at=now,bc_checked_at=now,on_checked_at=snapshot['checked_at'],record_count=len(records),bc_edition=edition,on_edition=snapshot['edition'],bc_dins=len(bc),on_dins=len(on),bc_non_din_rows_excluded=excluded_bc,on_non_dins_excluded=snapshot['non_dins_excluded'],dpd_product_count=len(products),bc_sha256=hashlib.sha256(zipped).hexdigest(),on_prefixes=snapshot['prefixes'],on_results_sha256=snapshot['results_sha256'],on_refresh='Retained dated snapshot. Automated Ontario retrieval is paused because its search presented a CAPTCHA to GitHub Actions; use the official site for newer listings.')
     (data/'status.json').write_text(json.dumps(status,indent=2)+'\n');print(json.dumps({k:v for k,v in status.items()if 'sha256'not in k}))
 if __name__=='__main__':main()

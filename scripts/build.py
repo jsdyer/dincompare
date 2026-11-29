@@ -9,6 +9,7 @@ import tempfile
 from urllib.parse import urlsplit
 
 from search_metadata import add_search_metadata
+from collection import build_collection
 from coverage_pages import generate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +83,7 @@ def build(root=ROOT):
         page = add_search_metadata(page, tool)
         index.write_text(page, encoding="utf-8")
         generate(stage,tool)
+        build_collection(stage,tool)
         (stage / ".nojekyll").touch()
         if output.exists():
             shutil.rmtree(output)
