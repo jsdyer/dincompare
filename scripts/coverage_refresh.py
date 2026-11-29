@@ -18,7 +18,9 @@ def fetch(url):
     return data
 def clean(text):return re.sub(r'\s+',' ',unescape(re.sub('<[^>]+>',' ',text))).strip()
 def parse_ontario(html):
-    if 'Search Results'not in html:raise ValueError('Ontario did not return its results page')
+    if 'Search Results'not in html:
+        title=re.search(r'<title[^>]*>(.*?)</title>',html,re.S|re.I)
+        raise ValueError('Ontario did not return its results page; title='+clean(title[1])[:120]if title else 'Ontario response has no page title; '+str(len(html))+' characters')
     matched=re.search(r'Products found:\s*([\d,]+)',html)
     rows=[]
     for row in re.findall(r'<tr\s+data-ri="\d+"[^>]*>(.*?)</tr>',html,re.S):
@@ -67,7 +69,10 @@ def main():
     on_edition=dt.datetime.strptime(m[1].replace(',',''),'%B %d %Y').date().isoformat()
     prefixes=list(string.ascii_lowercase+string.digits)
     def collect(prefix):
-        url=ON+'results.xhtml?q='+prefix+'&s=true&type=1';raw=fetch(url);return parse_ontario(raw.decode()),hashlib.sha256(raw).hexdigest()
+        url=ON+'results.xhtml?q='+prefix+'&s=true&type=1';raw=fetch(url)
+        try:rows=parse_ontario(raw.decode())
+        except ValueError as error:raise ValueError('Ontario prefix '+prefix+': '+str(error))from error
+        return rows,hashlib.sha256(raw).hexdigest()
     on={};hashes=[];excluded_on=set()
     with ThreadPoolExecutor(max_workers=2)as pool:
         for rows,digest in pool.map(collect,prefixes):
