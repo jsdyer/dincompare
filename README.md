@@ -4,6 +4,7 @@ Search Health Canada's Drug Product Database by an eight-digit DIN or brand name
 
 <!-- coolcode:guide -->
 Search a medication or eight-digit DIN across captured BC and Ontario formulary records. Keep plan membership separate from listing: BC preserves each active plan row, Special Authority/non-benefit labels and source limits; Ontario preserves its Limited Use and therapeutic-note flags with official criteria links. Every result shows source editions and retrieval date. Local saved searches, JSON exports, share links and eight real DIN guide pages sit alongside the original live Health Canada product comparison. Matching ingredients do not establish interchangeability or treatment suitability.
+Use the natural-health lookup for an eight-digit NPN or DIN-HM; it searches a separate Health Canada product licence database and does not indicate provincial formulary coverage.
 <!-- /coolcode:guide -->
 
 ## Sources and privacy
@@ -37,3 +38,7 @@ The build remains offline. Failed schema checks, source fetches or tests leave t
 The initial 8,421-DIN snapshot was successfully collected from the public search on November 29, 2026 (source edition October 30). Subsequent GitHub Actions requests encountered **Radware Bot Manager Captcha**. Automated Ontario requests have therefore been removed from the scheduled collector. No challenge solving, proxy workaround or network switching is used. `data/ontario-snapshot.json` retains the matched records and original date; BC refreshes never advance Ontario's date. The UI, guides and exports all disclose this limitation.
 
 A newer Ontario snapshot requires a provider-supported download/feed or a manually obtained, permitted source export. Review its identifier join and restriction links before replacing the snapshot; do not claim a new retrieval based on a successful BC run. The initial HTML parser remains available for validating permitted saved exports, but is not called by scheduled collection. No additional API key fixes this CAPTCHA restriction.
+
+## Natural health product lookup
+
+The [NPN and DIN-HM lookup](https://coolcode.ca/dincompare/natural-health/) calls Health Canada’s [Licensed Natural Health Products Database API](https://health-products.canada.ca/api/documentation/lnhpd-documentation-en.html) only after submission. Medicinal ingredient requests use the internal `lnhpd_id`, not the label number. The initial example is a dated capture, not a live claim. No access key is needed.

@@ -20,7 +20,7 @@ def result(record,status):
     return body
 
 def generate(stage,tool):
-    data=stage/'data/coverage';status=json.loads((data/'status.json').read_text());index=json.loads((data/'index.json').read_text());config=json.loads((stage/'coverage-config.json').read_text());links=[];urls=['https://coolcode.ca'+tool['url']];selected=[]
+    data=stage/'data/coverage';status=json.loads((data/'status.json').read_text());index=json.loads((data/'index.json').read_text());config=json.loads((stage/'coverage-config.json').read_text());links=[];urls=['https://coolcode.ca'+tool['url'], 'https://coolcode.ca'+tool['url']+'natural-health/'];selected=[]
     for name in config['guide_names']:
         matches=[r for r in index if name.lower()in r['brand'].lower()];matches.sort(key=lambda r:(not r['brand'].lower().startswith(name.lower()),r['din']))
         if not matches:raise ValueError('No real capture for guide '+name)

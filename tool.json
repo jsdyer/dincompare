@@ -1,7 +1,7 @@
 {
   "id": "dincompare",
   "title": "DIN Compare",
-  "description": "Search BC and Ontario drug formulary listings by DIN or medication, then compare official Health Canada product details.",
+  "description": "Search BC and Ontario drug formulary listings by DIN, compare Health Canada drugs, and look up NPN natural health products.",
   "category": "field-kit",
   "tags": [
     "health",
@@ -11,7 +11,8 @@
     "reference",
     "formulary",
     "Ontario",
-    "British Columbia"
+    "British Columbia",
+    "NPN"
   ],
   "icon": "hand-heart",
   "url": "/dincompare/",
@@ -21,6 +22,6 @@
   "data_info": {
     "mode": "mixed",
     "cadence": "Weekly BC refresh; retained Ontario snapshot; live product lookup",
-    "detail": "Dated BC and Ontario formulary records with plan/restriction flags, plus live Health Canada product details; listing is separate from personal eligibility."
+    "detail": "Dated BC and Ontario formulary records with plan/restriction flags, plus live Health Canada drug and natural product licence lookups; listing is separate from personal eligibility."
   }
 }
