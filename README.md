@@ -5,6 +5,8 @@ Search Health Canada's Drug Product Database by an eight-digit DIN or brand name
 <!-- coolcode:guide -->
 Search a medication or eight-digit DIN across captured BC and Ontario formulary records. Keep plan membership separate from listing: BC preserves each active plan row, Special Authority/non-benefit labels and source limits; Ontario preserves its Limited Use and therapeutic-note flags with official criteria links. Every result shows source editions and retrieval date. Local saved searches, JSON exports, share links and eight real DIN guide pages sit alongside the original live Health Canada product comparison. Matching ingredients do not establish interchangeability or treatment suitability.
 Use the natural-health lookup for an eight-digit NPN or DIN-HM; it searches a separate Health Canada product licence database and does not indicate provincial formulary coverage.
+
+Use the DIN or brand to check the linked Health Product Shortages Canada service for manufacturer reports. The directory does not supply pharmacy stock counts.
 <!-- /coolcode:guide -->
 
 ## Sources and privacy
