@@ -13,6 +13,14 @@ export function groupProducts(payload, number) {
   }
   return [...grouped.values()];
 }
+export function medicinalIngredient(i) {
+  const quantity = [i.quantity, i.quantity_unit_of_measure].filter(v => v !== null && v !== undefined && v !== '').join(' ');
+  const unit = String(i.potency_unit_of_measure ?? '').trim();
+  const amount = i.potency_amount;
+  const potency = amount !== null && amount !== undefined && String(amount).trim() && (Number(amount) !== 0 || unit)
+    ? ['potency', amount, unit].filter(v => v !== '').join(' ') : '';
+  return [i.ingredient_name || 'Unnamed ingredient', quantity, potency, i.source_material ? 'source ' + i.source_material : ''].filter(Boolean).join(' · ');
+}
 const endpoint = 'https://health-products.canada.ca/api/natural-licences/';
 async function fetchJson(path, id) {
   const query = new URLSearchParams({id, lang:'en', type:'json'});
@@ -24,6 +32,12 @@ if (typeof document !== 'undefined') {
   const form = document.querySelector('#npn-form');
   const message = document.querySelector('#message');
   const results = document.querySelector('#results');
+  const prefill = new URL(location.href).searchParams.get('npn');
+  if (/^\d{8}$/.test(prefill)) {
+    document.querySelector('#npn').value = prefill;
+    results.replaceChildren();
+    message.textContent = 'Submit to look up licence ' + prefill + ' in Health Canada’s database.';
+  }
   function add(parent, tag, text) { const el = document.createElement(tag); el.textContent = text; parent.append(el); return el; }
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -43,11 +57,7 @@ if (typeof document !== 'undefined') {
         const ingredientText = add(section, 'p', 'Loading medicinal ingredients…');
         try {
           const ingredients = records(await fetchJson('medicinalingredient', String(record.lnhpd_id)));
-          ingredientText.textContent = ingredients.length ? 'Medicinal ingredients: ' + ingredients.map(i => {
-            const quantity = [i.quantity, i.quantity_unit_of_measure].filter(v => v !== null && v !== undefined && v !== '').join(' ');
-            const potency = [i.potency_amount, i.potency_unit_of_measure].filter(v => v !== null && v !== undefined && v !== '').join(' ');
-            return [i.ingredient_name || 'Unnamed ingredient', quantity, potency ? `potency ${potency}` : '', i.source_material ? `source ${i.source_material}` : ''].filter(Boolean).join(' · ');
-          }).join('; ') : 'No medicinal ingredients were returned; see the official record.';
+          ingredientText.textContent = ingredients.length ? 'Medicinal ingredients: ' + ingredients.map(medicinalIngredient).join('; ') : 'No medicinal ingredients were returned; see the official record.';
         } catch { ingredientText.textContent = 'Medicinal ingredients could not be loaded. Check the official record.'; }
         const link = document.createElement('a'); link.href = `https://health-products.canada.ca/lnhpd-bdpsnh/info?licence=${encodeURIComponent(number)}`; link.textContent = 'Open the official product record'; section.append(link);
       }

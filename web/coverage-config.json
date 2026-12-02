@@ -1,1 +1,23 @@
-{"default_din":"02471469","guide_names":["Ozempic","Eliquis","Jardiance","Metformin","Atorvastatin","Synthroid","Amoxicillin","Salbutamol"]}
+{
+  "default_din": "02471469",
+  "guide_names": [
+    "Ozempic",
+    "Eliquis",
+    "Jardiance",
+    "Metformin",
+    "Atorvastatin",
+    "Synthroid",
+    "Amoxicillin",
+    "Salbutamol"
+  ],
+  "exact_guides": {
+    "02237452": "Peridex",
+    "02544555": "Myalepta"
+  },
+  "ns_example_dins": [
+    "02471469",
+    "02377233",
+    "02237452",
+    "02544555"
+  ]
+}

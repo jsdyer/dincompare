@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from search_metadata import add_search_metadata
 from collection import build_collection
 from coverage_pages import generate
+from nova_scotia import join_coverage
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -82,6 +83,7 @@ def build(root=ROOT):
             raise ValueError("Unresolved template placeholder in web/index.html")
         page = add_search_metadata(page, tool)
         index.write_text(page, encoding="utf-8")
+        join_coverage(stage / "data/coverage")
         generate(stage,tool)
         build_collection(stage,tool)
         (stage / ".nojekyll").touch()

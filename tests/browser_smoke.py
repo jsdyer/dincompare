@@ -4,6 +4,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import shutil
 import os
+import json
 import tempfile
 import threading
 from playwright.sync_api import sync_playwright
@@ -29,10 +30,49 @@ def main():
                 page = browser.new_page(viewport={"width": 1280, "height": 1000})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
+                base = f"http://127.0.0.1:{server.server_port}/example-tool/"
+                federal_requests = []
+                page.on('request', lambda req: federal_requests.append(req.url) if 'health-products.canada.ca/api/' in req.url else None)
+                page.goto(base+'?drug=02552795#searchForm')
+                assert page.locator('#query').input_value() == '02552795'
                 page.wait_for_function("document.querySelector('#coverage-message').textContent.includes('Showing the captured')")
                 assert 'Special Authority required' in page.locator('#coverage-result').inner_text()
                 assert 'Limited Use' in page.locator('#coverage-result').inner_text()
+                status = json.loads((ROOT / 'dist/data/coverage/status.json').read_text())
+                def captured(din):
+                    shard = ROOT / ('dist/data/coverage/' + din[:3] + '.json')
+                    return json.loads(shard.read_text()).get(din, {}) if shard.exists() else {}
+                def check_ns(page_text, record):
+                    rows = record.get('ns', [])
+                    if not rows:
+                        assert status['ns_no_match'] in page_text
+                    for row in rows:
+                        assert row['product'] in page_text
+                        if row['benefit']:
+                            for c in row['benefit'].strip('*'):
+                                assert status['ns_plan_codes'][c] in page_text
+                        else:
+                            assert status['ns_blank'] in page_text
+                check_ns(page.locator('#coverage-result').inner_text(), captured('02471469'))
+                assert page.url.endswith('#searchForm')
+                assert not federal_requests
+                page.goto(base+'natural-health/?npn=80067279#npn-form')
+                assert page.locator('#npn').input_value() == '80067279'
+                assert not federal_requests
+                page.goto(base+'formulary/nova-scotia/')
+                assert page.get_by_role('heading', name='Nova Scotia Pharmacare formulary by DIN').is_visible()
+                page.get_by_role('link', name='Peridex', exact=True).click()
+                check_ns(page.locator('main').inner_text(), captured('02237452'))
+                page.get_by_role('link', name='Explore this DIN and search other medications').click()
+                page.wait_for_function("document.querySelector('#coverage-message').textContent.includes('Showing the captured')")
+                check_ns(page.locator('#coverage-result').inner_text(), captured('02237452'))
+                example = captured('02544555')
+                if example:
+                    page.goto(base+'?din=02544555#provincial')
+                    page.wait_for_function("document.querySelector('#coverage-message').textContent.includes('Showing the captured')")
+                    check_ns(page.locator('#coverage-result').inner_text(), example)
+                    if not example['bc']:
+                        assert 'No matched DIN in the captured BC' in page.locator('#coverage-result').inner_text()
                 page.locator('#coverage-query').fill('Jardiance')
                 page.locator('#coverage-form button').click()
                 page.locator('#coverage-hits button').first.click()
@@ -43,7 +83,7 @@ def main():
                 page.locator('#coverage-query').fill('00000000')
                 page.locator('#coverage-form button').click()
                 assert 'not a coverage decision' in page.locator('#coverage-result').inner_text()
-                import json
+                assert page.locator('#coverage-export').is_disabled()
                 fixtures = {
                     'drugproduct': [{'drug_code':2049,'drug_identification_number':'00326925','brand_name':'Example <img src=x onerror=alert(1)>','company_name':'Test company','class_name':'Human','last_update_date':'2026-01-01'}],
                     'activeingredient': [{'drug_code':2049,'ingredient_name':'TEST INGREDIENT','strength':'5','strength_unit':'MG'}],

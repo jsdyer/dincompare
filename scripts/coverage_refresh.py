@@ -1,5 +1,6 @@
 """Capture BC plan rows and Ontario public formulary search listings; never infer eligibility."""
 import csv,datetime as dt,hashlib,io,json,re,urllib.request,zipfile
+from nova_scotia import CAPTURE, WORKBOOK, capture, save_capture
 from html import unescape
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -53,6 +54,7 @@ def parse_bc(text,edition,valid):
 def main():
     now=dt.datetime.now(dt.timezone.utc).isoformat();products=json.loads(fetch(DPD));valid={str(p['drug_identification_number']).zfill(8):p for p in products}
     if len(valid)<30000:raise ValueError('Incomplete DPD validation set')
+    ns = capture(fetch(WORKBOOK), valid, now)
     zipped=fetch(BC)
     with zipfile.ZipFile(io.BytesIO(zipped))as archive:
         names=[n for n in archive.namelist()if re.fullmatch(r'pddf_\d{4}_\d{2}_\d{2}\.csv',n)]
@@ -70,6 +72,7 @@ def main():
         else:identity={k:v for k,v in snapshot['records'][din].items()if k!='on'}
         records[din]=dict(**identity,bc=bc.get(din,[]),on=on.get(din))
     data=ROOT/'web/data/coverage';data.mkdir(parents=True,exist_ok=True)
+    save_capture(data.parent / CAPTURE, ns)
     # Stable DIN-prefix shards avoid changing one enormous file on each refresh.
     for prefix in sorted({din[:3]for din in records}):
         (data/(prefix+'.json')).write_text(json.dumps({din:r for din,r in records.items()if din.startswith(prefix)},ensure_ascii=False,sort_keys=True,indent=1)+'\n')

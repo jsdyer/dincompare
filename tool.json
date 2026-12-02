@@ -1,7 +1,7 @@
 {
   "id": "dincompare",
   "title": "DIN Compare",
-  "description": "Search BC and Ontario drug formulary listings by DIN, compare Health Canada drugs, and look up NPN natural health products.",
+  "description": "Search BC, Ontario and Nova Scotia formulary records by DIN, compare Health Canada drugs and look up natural health product licences.",
   "category": "field-kit",
   "tags": [
     "health",
@@ -12,7 +12,8 @@
     "formulary",
     "Ontario",
     "British Columbia",
-    "NPN"
+    "NPN",
+    "Nova Scotia"
   ],
   "icon": "hand-heart",
   "url": "/dincompare/",
@@ -21,7 +22,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "cadence": "Weekly BC refresh; retained Ontario snapshot; live product lookup",
-    "detail": "Dated BC and Ontario formulary records with plan/restriction flags, plus live Health Canada drug and natural product licence lookups; listing is separate from personal eligibility."
+    "cadence": "Weekly BC and Nova Scotia checks, retained Ontario snapshot, live federal lookups",
+    "detail": "BC, Ontario and Nova Scotia publish separate formulary records. Compare dated plan codes and restrictions by DIN, or check live Health Canada drug and natural health product records."
   }
 }

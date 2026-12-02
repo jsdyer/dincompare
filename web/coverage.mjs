@@ -1,14 +1,169 @@
-import{findProducts,planLabel,validateDin}from'./coverage-model.mjs';
-const $=s=>document.querySelector(s),el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n};let index=[],status={},current=null,generation=0;const cache=new Map();
-async function get(path){const r=await fetch(path);if(!r.ok)throw Error('The saved formulary file could not be loaded. Try again or use the official source.');return r.json()}
-function link(parent,label,url){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a)}
-function line(parent,label,value){const p=el('p');p.append(el('strong',label+': '),document.createTextNode(value||'Not supplied'));parent.append(p)}
-async function show(din){const token=++generation;try{din=validateDin(din);if(!cache.has(din.slice(0,3)))cache.set(din.slice(0,3),await get('./data/coverage/'+din.slice(0,3)+'.json'));if(token!==generation)return;current=cache.get(din.slice(0,3))[din];const out=$('#coverage-result');out.replaceChildren();if(!current){out.append(el('p','No record in this capture. Absence is not a decision that a drug is excluded. Check the official formularies and exceptional-access routes.'));return}const h=el('h3',current.brand+' · DIN '+din);out.append(h,el('p',current.company));const grid=el('div');grid.className='grid';const bc=el('article'),on=el('article');bc.append(el('h4','British Columbia'),el('p','File edition '+status.bc_edition+' · Retrieved '+status.bc_checked_at));
-if(!current.bc.length)bc.append(el('p','No matched DIN in the captured BC edition. This is not an eligibility or non-coverage decision.'));
-for(const row of current.bc){const d=el('details'),sum=el('summary',planLabel(row)+' ('+row.plan+')');d.open=current.bc.length<=3;d.append(sum);for(const[k,v]of Object.entries({ 'Plan':row.plan_description,'Source product':row.brand+' · '+row.generic+' · '+row.form,'Effective date':row.effective,'Source end-date code':row.end,'Formulary listing date':row.listed,'Limited-use flag':row.limited_use,'LCA indicator':row.lca,'Pay-generic indicator':row.pay_generic,'Maximum days supply':row.max_days_supply,'Quantity-limit flag':row.quantity_limit,'Maximum daily quantity':row.max_daily_quantity,'Maximum period quantity':row.max_period_quantity,'Period days':row.period_days,'Maximum annual quantity':row.max_annual_quantity}))line(d,k,v);bc.append(d)}link(bc,'BC PharmaCare official drug search ↗','https://pharmacareformularysearch.gov.bc.ca/');bc.append(el('p','SA means prior Special Authority approval is required. NB is a non-benefit record. Other plan records do not establish your enrolment, deductible, reimbursement or cost. Quantity limits and LCA flags are source fields, not dosing advice. Dates such as 40001230 are source end-date codes.'));
-on.append(el('h4','Ontario'),el('p','Public formulary search edition '+status.on_edition+' · Captured '+status.on_checked_at));on.append(el('p',status.on_refresh));if(current.on){const r=current.on;line(on,'Listing','Found in the public formulary search');line(on,'Source product',r.product);line(on,'Generic',r.generic);line(on,'Limited Use',r.limited_use);line(on,'Therapeutic notes',r.therapeutic_notes);link(on,'Official product and coverage status ↗',r.url);if(r.limited_use_url){on.append(el('p'));link(on,'Read the official Limited Use criteria ↗',r.limited_use_url)}if(r.notes_url){on.append(el('p'));link(on,'Read the therapeutic notes ↗',r.notes_url)}}else{on.append(el('p','Not found in the captured generic-name prefix searches. Check the official formulary and Exceptional Access Program; this does not establish non-coverage.'));link(on,'Ontario official formulary ↗','https://www.formulary.health.gov.on.ca/formulary/')}
-on.append(el('p','A listing is separate from Ontario Drug Benefit eligibility. Limited Use criteria and any authorizations still apply; no personal eligibility or reimbursement amount is calculated.'));grid.append(bc,on);out.append(grid);const params=new URLSearchParams(location.search);params.set('din',din);history.replaceState(null,'','?'+params+'#provincial');$('#coverage-message').textContent='Showing the captured records for DIN '+din+'.';$('#coverage-query').value=din;$('#coverage-hits').replaceChildren();}catch(e){$('#coverage-message').textContent=e.message}}
-$('#coverage-form').onsubmit=e=>{e.preventDefault();const q=$('#coverage-query').value;if(/^\d{8}$/.test(q)){if(index.some(r=>r.din===q))show(q);else{$('#coverage-result').replaceChildren(el('p','No matched DIN in the captured formularies. Check official sources; this is not a coverage decision.'));$('#coverage-message').textContent='No captured match.'}return}const hits=findProducts(index,q),out=$('#coverage-hits');out.replaceChildren();for(const r of hits){const b=el('button',r.brand+' · '+r.din);b.type='button';b.onclick=()=>show(r.din);out.append(b)}$('#coverage-message').textContent=hits.length?`${hits.length} matching records shown. Select the exact DIN and product. Refine the name if needed.`:'No captured name match. Try the DIN or official source.'};
-$('#coverage-copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#coverage-message').textContent='Selection link copied.'}catch{$('#coverage-message').textContent='Copy the selection URL from your address bar.'}};
-$('#coverage-export').onclick=()=>{if(!current)return;const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({sources:status,notice:'Listing is not eligibility, reimbursement or prescribing advice.',record:current},null,2)],{type:'application/json'}));a.download='din-'+current.din+'-formulary.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
-try{[index,status]=await Promise.all([get('./data/coverage/index.json'),get('./data/coverage/status.json')]);const requested=new URLSearchParams(location.search).get('din')||'02471469';if(index.some(r=>r.din===requested))await show(requested);else{$('#coverage-query').value=requested;$('#coverage-message').textContent='The requested DIN is not in this capture. Check the official formulary.'}}catch(e){$('#coverage-message').textContent=e.message}
+import {findProducts, planLabel, validateDin} from './coverage-model.mjs';
+
+const $ = selector => document.querySelector(selector);
+const cache = new Map();
+let index = [], status = {}, current = null, generation = 0;
+
+function el(tag, text) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+async function get(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw Error('The saved formulary file could not be loaded. Try again or use the official source.');
+  return response.json();
+}
+function link(parent, label, url) {
+  const a = el('a', label);
+  a.href = url;
+  parent.append(a);
+}
+function line(parent, label, value) {
+  const p = el('p');
+  p.append(el('strong', label + ': '), document.createTextNode(value || 'Not supplied'));
+  parent.append(p);
+}
+function bcPanel(rows) {
+  const panel = el('article');
+  panel.append(el('h4', 'British Columbia'), el('p', 'File edition ' + status.bc_edition + ' · Retrieved ' + status.bc_checked_at));
+  if (!rows.length) panel.append(el('p', 'No matched DIN in the captured BC edition. This is not an eligibility or non-coverage decision.'));
+  for (const row of rows) {
+    const detail = el('details');
+    detail.open = rows.length <= 3;
+    detail.append(el('summary', planLabel(row) + ' (' + row.plan + ')'));
+    const fields = {'Plan': row.plan_description, 'Source product': [row.brand,row.generic,row.form].join(' · '),
+      'Effective date': row.effective, 'Source end-date code': row.end, 'Formulary listing date': row.listed,
+      'Limited-use flag': row.limited_use, 'LCA indicator': row.lca, 'Pay-generic indicator': row.pay_generic,
+      'Maximum days supply': row.max_days_supply, 'Quantity-limit flag': row.quantity_limit, 'Maximum daily quantity': row.max_daily_quantity,
+      'Maximum period quantity': row.max_period_quantity, 'Period days': row.period_days, 'Maximum annual quantity': row.max_annual_quantity};
+    for (const [label, value] of Object.entries(fields)) line(detail, label, value);
+    panel.append(detail);
+  }
+  link(panel, 'BC PharmaCare official drug search', 'https://pharmacareformularysearch.gov.bc.ca/');
+  panel.append(el('p', 'SA requires Special Authority approval. NB identifies a non-benefit record. Confirm your enrolment, deductible and reimbursement with the program. Quantity limits and LCA flags are source fields. Dates such as 40001230 are source end-date codes.'));
+  return panel;
+}
+function onPanel(row) {
+  const panel = el('article');
+  panel.append(el('h4', 'Ontario'), el('p', 'Public formulary search edition ' + status.on_edition + ' · Captured ' + status.on_checked_at), el('p', status.on_refresh));
+  if (row) {
+    line(panel, 'Listing', 'Found in the public formulary search');
+    for (const [label, value] of [['Source product', row.product], ['Generic', row.generic], ['Limited Use', row.limited_use], ['Therapeutic notes', row.therapeutic_notes]]) line(panel, label, value);
+    for (const [label, url] of [['Official product and coverage status', row.url], ['Read the official Limited Use criteria', row.limited_use_url], ['Read the therapeutic notes', row.notes_url]]) {
+      if (url) { const p = el('p'); link(p, label, url); panel.append(p); }
+    }
+  } else {
+    panel.append(el('p', 'No match in the captured generic-name searches. Check the official formulary and Exceptional Access Program.'));
+    link(panel, 'Ontario official formulary', 'https://www.formulary.health.gov.on.ca/formulary/');
+  }
+  panel.append(el('p', 'Ontario Drug Benefit eligibility, Limited Use criteria and any authorizations still apply.'));
+  return panel;
+}
+function nsPanel(rows) {
+  const panel = el('article');
+  panel.append(el('h4', 'Nova Scotia Pharmacare'), el('p', 'Formulary edition ' + status.ns_edition + ' · Retrieved ' + status.ns_checked_at));
+  if (!rows.length) panel.append(el('p', status.ns_no_match));
+  for (const row of rows) {
+    line(panel, 'Source product', row.product);
+    if (row.benefit) {
+      line(panel, 'Benefit status', row.benefit);
+      const list = el('ul');
+      for (const code of row.benefit.replace('*', '')) list.append(el('li', status.ns_plan_codes[code]));
+      panel.append(list);
+    } else panel.append(el('p', status.ns_blank));
+    if (row.product.includes('*') || row.benefit.includes('*')) panel.append(el('p', status.ns_footnote));
+  }
+  link(panel, 'Official Nova Scotia formulary and vendor workbook', status.ns_formulary);
+  const p = el('p');
+  link(p, 'Read the official formulary and Appendix III', status.ns_pdf);
+  panel.append(p);
+  return panel;
+}
+function selection(record) {
+  current = record;
+  $('#coverage-copy').disabled = !record;
+  $('#coverage-export').disabled = !record;
+}
+function selectedUrl(din) {
+  const url = new URL(location.href);
+  url.searchParams.delete('drug');
+  url.searchParams.set('din', din);
+  url.hash = 'provincial';
+  return url;
+}
+function noMatch(query) {
+  generation++;
+  selection(null);
+  $('#coverage-hits').replaceChildren();
+  $('#coverage-result').replaceChildren(el('p', 'No matched DIN in the captured formularies. Check official sources; this is not a coverage decision.'));
+  $('#coverage-message').textContent = 'No captured match.';
+  $('#coverage-query').value = query;
+}
+async function show(din, updateLocation=true) {
+  const token = ++generation;
+  try {
+    din = validateDin(din);
+    const prefix = din.slice(0, 3);
+    if (!cache.has(prefix)) cache.set(prefix, await get('./data/coverage/' + prefix + '.json'));
+    if (token !== generation) return;
+    const record = cache.get(prefix)[din];
+    if (!record) { noMatch(din); return; }
+    selection(record);
+    const grid = el('div');
+    grid.className = 'grid thirds';
+    grid.append(bcPanel(record.bc), onPanel(record.on), nsPanel(record.ns || []));
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), grid);
+    if (updateLocation) history.replaceState(null, '', selectedUrl(din));
+    $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
+    $('#coverage-query').value = din;
+    $('#coverage-hits').replaceChildren();
+  } catch (error) {
+    if (token === generation) { selection(null); $('#coverage-result').replaceChildren(); $('#coverage-message').textContent = error.message; }
+  }
+}
+$('#coverage-form').onsubmit = event => {
+  event.preventDefault();
+  const query = $('#coverage-query').value.trim();
+  if (/^\d{8}$/.test(query)) {
+    if (index.some(row => row.din === query)) show(query);
+    else noMatch(query);
+    return;
+  }
+  generation++;
+  selection(null);
+  $('#coverage-result').replaceChildren();
+  const hits = findProducts(index, query), out = $('#coverage-hits');
+  out.replaceChildren();
+  for (const row of hits) {
+    const button = el('button', row.brand + ' · ' + row.din);
+    button.type = 'button';
+    button.onclick = () => show(row.din);
+    out.append(button);
+  }
+  $('#coverage-message').textContent = hits.length ? hits.length + ' matching records shown. Select the exact product and DIN.' : 'No captured name match. Try the DIN or official source.';
+};
+$('#coverage-copy').onclick = async () => {
+  if (!current) return;
+  const url = selectedUrl(current.din);
+  try { await navigator.clipboard.writeText(url.href); $('#coverage-message').textContent = 'Selection link copied.'; }
+  catch { history.replaceState(null, '', url); $('#coverage-message').textContent = 'Copy the selection URL from your address bar.'; }
+};
+$('#coverage-export').onclick = () => {
+  if (!current) return;
+  const data = JSON.stringify({sources: status, notice: 'Listing is not eligibility, reimbursement or prescribing advice.', record: {...current, ns: current.ns || []}}, null, 2);
+  const a = el('a');
+  a.href = URL.createObjectURL(new Blob([data], {type:'application/json'}));
+  a.download = 'din-' + current.din + '-formulary.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+try {
+  [index, status] = await Promise.all([get('./data/coverage/index.json'), get('./data/coverage/status.json')]);
+  const requested = new URL(location.href).searchParams.get('din') || $('#coverage-query').defaultValue;
+  if (index.some(row => row.din === requested)) await show(requested, false);
+  else noMatch(requested);
+} catch (error) {
+  selection(null);
+  $('#coverage-message').textContent = error.message;
+}
