@@ -1,3 +1,4 @@
+import {compactDin} from './model.mjs';
 import {findProducts, planLabel, validateDin} from './coverage-model.mjs';
 
 const $ = selector => document.querySelector(selector);
@@ -113,7 +114,16 @@ async function show(din, updateLocation=true) {
     const grid = el('div');
     grid.className = 'grid thirds';
     grid.append(bcPanel(record.bc), onPanel(record.on), nsPanel(record.ns || []));
-    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), grid);
+    const transfer = el('button', 'Use DIN ' + din + ' in the Health Canada search');
+    transfer.type = 'button';
+    transfer.className = 'secondary';
+    transfer.onclick = () => {
+      $('#query').value = din;
+      $('#query').dispatchEvent(new Event('prefill'));
+      $('#federal').scrollIntoView();
+      $('#query').focus({preventScroll:true});
+    };
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), transfer, grid);
     if (updateLocation) history.replaceState(null, '', selectedUrl(din));
     $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
     $('#coverage-query').value = din;
@@ -124,7 +134,22 @@ async function show(din, updateLocation=true) {
 }
 $('#coverage-form').onsubmit = event => {
   event.preventDefault();
-  const query = $('#coverage-query').value.trim();
+  const url = new URL(location.href);
+  if (url.searchParams.has('din')) {
+    url.searchParams.delete('din');
+    history.replaceState(null, '', url);
+  }
+  const entered = $('#coverage-query').value.trim();
+  const digits = compactDin(entered);
+  const query = /^\d+$/.test(digits) ? digits : entered;
+  if (/^\d+$/.test(query) && query.length !== 8) {
+    generation++;
+    selection(null);
+    $('#coverage-hits').replaceChildren();
+    $('#coverage-result').replaceChildren();
+    $('#coverage-message').textContent = 'Enter all eight DIN digits, including any zeros at the start.';
+    return;
+  }
   if (/^\d{8}$/.test(query)) {
     if (index.some(row => row.din === query)) show(query);
     else noMatch(query);
@@ -158,8 +183,18 @@ $('#coverage-export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
+$('#coverage-form button').disabled = true;
 try {
   [index, status] = await Promise.all([get('./data/coverage/index.json'), get('./data/coverage/status.json')]);
+  $('#coverage-form button').disabled = false;
+  for (const button of document.querySelectorAll('[data-example]')) {
+    button.onclick = () => {
+      $('#coverage-query').value = button.dataset.example;
+      $('#coverage-form').requestSubmit();
+      ($('#coverage-hits button') || $('#coverage-query')).focus();
+    };
+  }
+  $('.examples').hidden = false;
   const requested = new URL(location.href).searchParams.get('din') || $('#coverage-query').defaultValue;
   if (index.some(row => row.din === requested)) await show(requested, false);
   else noMatch(requested);

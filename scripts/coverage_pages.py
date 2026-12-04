@@ -39,5 +39,20 @@ def generate(stage,tool):
     nova_scotia_guide(stage, tool, status, ns_examples)
     links.insert(0, '<li><a href="./formulary/nova-scotia/">Nova Scotia Pharmacare benefit codes and DIN examples</a></li>')
     urls.append('https://coolcode.ca'+tool['url']+'formulary/nova-scotia/')
-    default=config['default_din'];initial=json.loads((data/(default[:3]+'.json')).read_text())[default];path=stage/'index.html';page=path.read_text().replace('<!-- coverage-summary -->','<p>'+f"{status['record_count']:,}"+' matched DINs across the captures; '+f"{status['bc_dins']:,}"+' in BC, '+f"{status['on_dins']:,}"+' in Ontario and '+f"{status['ns_dins']:,}"+' in Nova Scotia. These are source-listing counts, not counts of drugs covered for everyone.</p>'+sources(status)).replace('<!-- coverage-initial -->',result(initial,status)).replace('<!-- coverage-sources -->',sources(status)).replace('<!-- coverage-guides -->','<ul>'+''.join(links)+'</ul>');path.write_text(page)
+    default = config['default_din']
+    initial = json.loads((data / (default[:3] + '.json')).read_text())[default]
+    dates = ('BC ' + h(status['bc_edition']) + ' · Ontario ' + h(status['on_edition'])
+             + ' (retained edition) · Nova Scotia ' + h(status['ns_edition']))
+    summary = (f'<details class="editions"><summary>{dates}</summary>'
+               f"<p>{status['record_count']:,} distinct DINs across the saved lists. "
+               f"The totals are {status['bc_dins']:,} in BC, {status['on_dins']:,} in Ontario "
+               f"and {status['ns_dins']:,} in Nova Scotia. A DIN can appear in more than one province.</p>"
+               '<a href="#coverage-sources">Source dates and limits</a></details>')
+    path = stage / 'index.html'
+    page = (path.read_text().replace('__DEFAULT_DIN__', h(default))
+            .replace('<!-- coverage-summary -->', summary)
+            .replace('<!-- coverage-initial -->', result(initial, status))
+            .replace('<!-- coverage-sources -->', sources(status))
+            .replace('<!-- coverage-guides -->', '<ul>' + ''.join(links) + '</ul>'))
+    path.write_text(page)
     (stage/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+h(u)+'</loc></url>'for u in urls)+'</urlset>')

@@ -1,7 +1,7 @@
 {
   "id": "dincompare",
   "title": "DIN Compare",
-  "description": "Search BC, Ontario and Nova Scotia formulary records by DIN, compare Health Canada drugs and look up natural health product licences.",
+  "description": "Look up a Canadian medicine by name or Drug Identification Number (DIN). Compare Health Canada records and public drug plan listings in BC, Ontario and Nova Scotia.",
   "category": "field-kit",
   "tags": [
     "health",
@@ -13,7 +13,11 @@
     "Ontario",
     "British Columbia",
     "NPN",
-    "Nova Scotia"
+    "Nova Scotia",
+    "Drug Identification Number",
+    "medication",
+    "prescription",
+    "Ozempic"
   ],
   "icon": "hand-heart",
   "url": "/dincompare/",

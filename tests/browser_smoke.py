@@ -56,6 +56,25 @@ def main():
                 check_ns(page.locator('#coverage-result').inner_text(), captured('02471469'))
                 assert page.url.endswith('#searchForm')
                 assert not federal_requests
+                assert 'Drug Identification Number' in page.locator('.intro').first.inner_text()
+                page.set_viewport_size({'width':320, 'height':810})
+                page.click('[data-example="Ozempic"]')
+                assert page.locator('#coverage-hits button').count() > 1
+                page.locator('#coverage-hits button', has_text='02471469').click()
+                transfer = page.locator('#coverage-result button.secondary')
+                transfer.click()
+                assert page.locator('#query').input_value() == '02471469'
+                assert page.locator('#statusFilter').input_value() == ''
+                assert not federal_requests
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                page.fill('#coverage-query','2471469')
+                page.click('#coverage-form button')
+                assert 'zeros' in page.locator('#coverage-message').inner_text()
+                page.fill('#coverage-query','DIN 0247 1469')
+                page.click('#coverage-form button')
+                transfer.wait_for()
+                assert page.locator('#coverage-query').input_value() == '02471469'
+                page.set_viewport_size({'width':1280, 'height':1000})
                 page.goto(base+'natural-health/?npn=80067279#npn-form')
                 assert page.locator('#npn').input_value() == '80067279'
                 assert not federal_requests
@@ -101,6 +120,7 @@ def main():
                 assert page.locator('#results img').count()==0
                 page.get_by_role('button',name='Add to comparison',exact=True).click()
                 page.locator('#comparison table').wait_for()
+                assert page.locator('#jumpCompare').is_visible()
                 assert 'TEST INGREDIENT' in page.locator('#comparison').inner_text()
                 assert 'Not supplied' in page.locator('#comparison').inner_text()
                 assert 'Marketed' in page.locator('#comparison').inner_text()
