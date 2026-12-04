@@ -30,7 +30,7 @@ def ns_result(record, status):
 def guide(stage, tool, status, examples):
     route = 'formulary/nova-scotia/'
     title = 'Nova Scotia Pharmacare formulary by DIN'
-    description = 'Read Nova Scotia benefit codes, exception status and blank entries using exact DINs, then compare the same product in BC and Ontario.'
+    description = 'Read Nova Scotia benefit codes, exception status and blank entries using exact DINs, then compare the same product in four other provinces.'
     rows = []
     for label, din, path, record in examples:
         codes = ', '.join(dict.fromkeys(r['benefit'] or 'Blank' for r in record.get('ns', []))) or 'No matched row'
@@ -46,7 +46,7 @@ def guide(stage, tool, status, examples):
 <section class="panel"><h2>Read a benefit field</h2><p>The workbook uses letters to identify programs or exception status. A code can contain several letters. Check the conditions for your plan with Nova Scotia Pharmacare or your pharmacist.</p>
 <dl>{codes}</dl><p>{h(status['ns_footnote'])}</p>
 <p>{h(status['ns_blank'])} If the search has no matched row, the capture supplies no provincial decision for that DIN.</p></section>
-<section class="panel"><h2>Look up a published example</h2><p>These exact DINs open the Nova Scotia, British Columbia and Ontario entries with each province’s own edition date.</p>
+<section class="panel"><h2>Look up a published example</h2><p>These exact DINs open the five provincial entries with each province’s own edition date.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Product</th><th scope="col">DIN</th><th scope="col">Nova Scotia benefit field</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></section>
 <section><h2>Source and coverage</h2><p>Edition {h(status['ns_edition'])}, retrieved {h(status['ns_checked_at'])}. The drug worksheet contains {status['ns_dins']:,} distinct identifiers matched to Health Canada DINs. This search omits the separate supply sheets and identifiers without a federal DIN match. The workbook's reimbursement prices do not establish an individual's cost.</p>
 <p><a href="{SOURCE}">Official Nova Scotia formulary and vendor workbook</a> · <a href="{PDF}">Printed guide, benefit legend and Appendix III</a></p></section>

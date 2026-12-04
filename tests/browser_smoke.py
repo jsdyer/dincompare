@@ -54,6 +54,13 @@ def main():
                         else:
                             assert status['ns_blank'] in page_text
                 check_ns(page.locator('#coverage-result').inner_text(), captured('02471469'))
+                for key in ('sk', 'nb'):
+                    panel = page.locator('#plan-'+key)
+                    assert status[key+'_edition'] in panel.inner_text()
+                    for row in captured('02471469').get(key, []):
+                        assert row['label'] in panel.inner_text()
+                        if key == 'nb':
+                            assert panel.locator('a[href*="#page="]').first.get_attribute('href').endswith('#page='+str(row['page']))
                 assert page.url.endswith('#searchForm')
                 assert not federal_requests
                 assert 'Drug Identification Number' in page.locator('.intro').first.inner_text()
@@ -62,6 +69,8 @@ def main():
                 assert page.locator('#coverage-hits button').count() > 1
                 page.locator('#coverage-hits button', has_text='02471469').click()
                 transfer = page.locator('#coverage-result button.secondary')
+                page.locator('a[href="#plan-nb"]').click()
+                assert page.url.endswith('#plan-nb')
                 transfer.click()
                 assert page.locator('#query').input_value() == '02471469'
                 assert page.locator('#statusFilter').input_value() == ''

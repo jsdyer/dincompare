@@ -1,7 +1,7 @@
 {
   "id": "dincompare",
   "title": "DIN Compare",
-  "description": "Look up a Canadian medicine by name or Drug Identification Number (DIN). Compare Health Canada records and public drug plan listings in BC, Ontario and Nova Scotia.",
+  "description": "Look up a Canadian medicine by name or Drug Identification Number (DIN). Compare Health Canada records and public drug plan listings in BC, Saskatchewan, Ontario, New Brunswick and Nova Scotia.",
   "category": "field-kit",
   "tags": [
     "health",
@@ -14,6 +14,8 @@
     "British Columbia",
     "NPN",
     "Nova Scotia",
+    "Saskatchewan",
+    "New Brunswick",
     "Drug Identification Number",
     "medication",
     "prescription",
@@ -26,7 +28,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "cadence": "Weekly BC and Nova Scotia checks, retained Ontario snapshot, live federal lookups",
-    "detail": "BC, Ontario and Nova Scotia publish separate formulary records. Compare dated plan codes and restrictions by DIN, or check live Health Canada drug and natural health product records."
+    "cadence": "Weekly BC, Saskatchewan, New Brunswick and Nova Scotia checks, retained Ontario snapshot, live federal lookups",
+    "detail": "BC, Saskatchewan, Ontario, New Brunswick and Nova Scotia publish separate formulary records. Compare dated plan codes and restrictions by DIN, or check live Health Canada drug and natural health product records."
   }
 }

@@ -95,8 +95,12 @@ def save_capture(path, data):
 
 
 def join_coverage(data):
-    """Materialize all three provinces into the existing browser shards at build time."""
-    source = data.parent / CAPTURE
+    """Merge each separate provincial snapshot into the existing browser shards."""
+    for key, name in [("ns", CAPTURE), ("sk", "sk.json.gz"), ("nb", "nb.json.gz")]:
+        join_snapshot(data, key, data.parent / name)
+
+
+def join_snapshot(data, key, source):
     snapshot = json.loads(gzip.decompress(source.read_bytes()))
     index_file = data / 'index.json'
     index = {r['din']: r for r in json.loads(index_file.read_text())}
@@ -109,10 +113,11 @@ def join_coverage(data):
         for din, entry in entries.items():
             identity = {key: entry[key] for key in ('brand', 'company', 'drug_code')}
             record = records.setdefault(din, dict(din=din, **identity, bc=[], on=None))
-            record['ns'] = entry['rows']
+            record[key] = entry['rows']
             row = index.setdefault(din, dict(din=din, brand=record['brand'], company=record['company'], generic=''))
-            terms = {value for r in entry['rows'] for value in (r['product'], r['category']) if value}
-            row['ns_terms'] = ' · '.join(sorted(terms))
+            terms = {value for r in entry['rows'] for value in (r.get('product'), r.get('category')) if value}
+            if terms:
+                row[key+'_terms'] = ' · '.join(sorted(terms))
         path.write_text(json.dumps(records, ensure_ascii=False, separators=(',', ':')) + '\n')
     index_file.write_text(json.dumps([index[k] for k in sorted(index)], ensure_ascii=False, separators=(',', ':')) + '\n')
     status_file = data / 'status.json'

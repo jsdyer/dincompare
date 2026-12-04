@@ -1,6 +1,7 @@
 """Capture BC plan rows and Ontario public formulary search listings; never infer eligibility."""
 import csv,datetime as dt,hashlib,io,json,re,urllib.request,zipfile
 from nova_scotia import CAPTURE, WORKBOOK, capture, save_capture
+from extra_formularies import NAMES, refresh
 from html import unescape
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -72,6 +73,8 @@ def main():
         else:identity={k:v for k,v in snapshot['records'][din].items()if k!='on'}
         records[din]=dict(**identity,bc=bc.get(din,[]),on=on.get(din))
     data=ROOT/'web/data/coverage';data.mkdir(parents=True,exist_ok=True)
+    for key in NAMES:
+        refresh(data.parent / (key+".json.gz"), key, fetch, valid, now)
     save_capture(data.parent / CAPTURE, ns)
     # Stable DIN-prefix shards avoid changing one enormous file on each refresh.
     for prefix in sorted({din[:3]for din in records}):

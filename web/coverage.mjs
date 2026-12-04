@@ -42,7 +42,7 @@ function bcPanel(rows) {
     panel.append(detail);
   }
   link(panel, 'BC PharmaCare official drug search', 'https://pharmacareformularysearch.gov.bc.ca/');
-  panel.append(el('p', 'SA requires Special Authority approval. NB identifies a non-benefit record. Confirm your enrolment, deductible and reimbursement with the program. Quantity limits and LCA flags are source fields. Dates such as 40001230 are source end-date codes.'));
+  panel.append(el('p', 'SA requires Special Authority approval. In BC, the plan code NB means non-benefit. Confirm your enrolment, deductible and reimbursement with the program. Quantity limits and LCA flags are source fields. Dates such as 40001230 are source end-date codes.'));
   return panel;
 }
 function onPanel(row) {
@@ -81,6 +81,23 @@ function nsPanel(rows) {
   panel.append(p);
   return panel;
 }
+function extraPanel(key, name, rows) {
+  const panel = el('article');
+  panel.append(el('h4', name), el('p', 'Edition ' + status[key+'_edition'] + ' · Retrieved ' + status[key+'_checked_at']));
+  if (status[key+'_retained']) panel.append(el('strong', 'The latest check failed. Showing the earlier edition.'));
+  if (!rows.length) panel.append(el('p', 'No matching DIN in this edition. Check the provincial plan for other options.'));
+  for (const row of rows) {
+    if (row.product) panel.append(el('p', [row.product, row.category, row.form].join(' · ')));
+    panel.append(el('p', row.label));
+    if (row.page) {
+      const p = el('p');
+      link(p, 'Formulary PDF · printed page ' + row.printed_page, status.nb_file + '#page=' + row.page);
+      panel.append(p, el('p', 'If the PDF has changed, search for the DIN. Check dates, plan codes and restrictions in the original.'));
+    }
+  }
+  link(panel, 'Official ' + name + ' formulary', status[key+'_source']);
+  return panel;
+}
 function selection(record) {
   current = record;
   $('#coverage-copy').disabled = !record;
@@ -113,7 +130,18 @@ async function show(din, updateLocation=true) {
     selection(record);
     const grid = el('div');
     grid.className = 'grid thirds';
-    grid.append(bcPanel(record.bc), onPanel(record.on), nsPanel(record.ns || []));
+    grid.append(bcPanel(record.bc), extraPanel('sk', 'Saskatchewan', record.sk || []), onPanel(record.on),
+      extraPanel('nb', 'New Brunswick', record.nb || []), nsPanel(record.ns || []));
+    const jumps = el('p', 'Jump to a plan · ');
+    const keys = ['bc','sk','on','nb','ns'];
+    Array.from(grid.children).forEach((panel,i) => {
+      const key = keys[i];
+      panel.id = 'plan-' + key;
+      panel.tabIndex = -1;
+      if (i) jumps.append(' · ');
+      const found = key === 'on' ? record.on : record[key]?.length;
+      link(jumps, key.toUpperCase() + (found ? ' record' : ' no match'), '#'+panel.id);
+    });
     const transfer = el('button', 'Use DIN ' + din + ' in the Health Canada search');
     transfer.type = 'button';
     transfer.className = 'secondary';
@@ -123,7 +151,7 @@ async function show(din, updateLocation=true) {
       $('#federal').scrollIntoView();
       $('#query').focus({preventScroll:true});
     };
-    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), transfer, grid);
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), transfer, jumps, grid);
     if (updateLocation) history.replaceState(null, '', selectedUrl(din));
     $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
     $('#coverage-query').value = din;
@@ -176,7 +204,7 @@ $('#coverage-copy').onclick = async () => {
 };
 $('#coverage-export').onclick = () => {
   if (!current) return;
-  const data = JSON.stringify({sources: status, notice: 'Listing is not eligibility, reimbursement or prescribing advice.', record: {...current, ns: current.ns || []}}, null, 2);
+  const data = JSON.stringify({sources: status, notice: 'Listing is not eligibility, reimbursement or prescribing advice.', record: {...current, ns: current.ns || [], sk: current.sk || [], nb: current.nb || []}}, null, 2);
   const a = el('a');
   a.href = URL.createObjectURL(new Blob([data], {type:'application/json'}));
   a.download = 'din-' + current.din + '-formulary.json';

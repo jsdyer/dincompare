@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 from search_metadata import add_search_metadata
 FOLDER='formulary'
 TITLE='Medication formulary record guides'
-DESCRIPTION='Look up exact DIN examples in dated BC, Ontario and Nova Scotia records. Drug listing is separate from plan eligibility and personal reimbursement.'
+DESCRIPTION='Look up exact DIN examples in dated records from BC, Saskatchewan, Ontario, New Brunswick and Nova Scotia. Drug listing is separate from plan eligibility and personal reimbursement.'
 def build_collection(stage,tool):
     directory=stage/FOLDER;pages=sorted(directory.glob('*/index.html'))
     if not pages:raise ValueError('No generated result pages for collection '+FOLDER)
