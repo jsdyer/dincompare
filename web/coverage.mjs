@@ -1,3 +1,4 @@
+import {shortagePanel} from './shortages.mjs';
 import {compactDin} from './model.mjs';
 import {findProducts, planLabel, validateDin} from './coverage-model.mjs';
 
@@ -181,7 +182,7 @@ async function show(din, updateLocation=true) {
       $('#federal').scrollIntoView();
       $('#query').focus({preventScroll:true});
     };
-    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), recordMap(record,keys), transfer, grid);
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), shortagePanel(din), recordMap(record,keys), transfer, grid);
     if (updateLocation) history.replaceState(null, '', selectedUrl(din));
     $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
     $('#coverage-query').value = din;

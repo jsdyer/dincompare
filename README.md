@@ -7,6 +7,7 @@ A Drug Identification Number (DIN) is the eight-digit number beside DIN on a Can
 Use the natural-health lookup for an eight-digit NPN or DIN-HM; it searches a separate Health Canada product licence database and does not indicate provincial formulary coverage.
 
 Use the DIN or brand to check the linked Health Product Shortages Canada service for manufacturer reports. The directory does not supply pharmacy stock counts.
+Read the dated manufacturer shortage report beside an exact DIN in the plan lookup, product results or comparison. Open the official report to check for changes.
 <!-- /coolcode:guide -->
 
 ## Sources and privacy
@@ -62,3 +63,5 @@ A newer Ontario snapshot requires a provider-supported download/feed or a manual
 The [NPN and DIN-HM lookup](https://coolcode.ca/dincompare/natural-health/) calls Health Canada’s [Licensed Natural Health Products Database API](https://health-products.canada.ca/api/documentation/lnhpd-documentation-en.html) only after submission. Medicinal ingredient requests use the internal `lnhpd_id`, not the label number. The initial example is a dated capture, not a live claim. No access key is needed.
 
 Prefill the federal forms with `?drug=02552795#searchForm` on the tool homepage or `?npn=80067279#npn-form` on the natural-health page. The visitor submits before a request goes to Health Canada. A zero potency amount without a unit is omitted from medicinal ingredient results, following the blank field in the official licence display.
+
+The page downloads one shared /shortagediary/data/din-summary.json and matches locally, preserving leading zeroes. This request carries no search or DIN. The archive comes from the dated Health Product Shortages Canada snapshot preserved by SORCShortages. The edition can lag current reports. No match, an unavailable archive and a resolved filing have distinct labels. Provincial eligibility and pharmacy stock are independent. Shortage Diary rebuilds the index with its existing publication. Test on the shared domain or serve the sibling build at /shortagediary/.

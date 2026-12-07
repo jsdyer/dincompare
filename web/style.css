@@ -23,3 +23,5 @@
 .plan-strip .record-absent{background:#eef1ee;color:#1e3641;border-style:dashed}
 .plan-strip a:focus-visible{outline:3px solid #ac4700;outline-offset:2px}
 @media(max-width:520px){#record-map{padding:.5rem}.plan-strip span{font-size:.69rem}.plan-strip strong{font-size:.85rem}}
+
+.shortage-box{margin:.7rem 0;padding:.8rem;background:#eef7f3;color:#132f38;border-inline-start:4px solid #246655;overflow-wrap:anywhere;line-height:1.5}.shortage-box p{margin:.35rem 0}.shortage-box a{color:#114e72;text-decoration:underline}
