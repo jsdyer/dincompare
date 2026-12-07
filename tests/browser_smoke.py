@@ -64,6 +64,18 @@ def main():
                 assert page.url.endswith('#searchForm')
                 assert not federal_requests
                 assert 'Drug Identification Number' in page.locator('.intro').first.inner_text()
+                assert page.locator('#record-map a[href^="#plan-"]').count() == 5
+                assert page.locator('#record-map a[href^="/shortagediary/"]').get_attribute('href').endswith('#din=02471469')
+                page.click('#record-map button')
+                page.fill('#coverage-query', '02237452')
+                page.click('#coverage-form button')
+                page.wait_for_selector('#record-map .plan-strip:nth-of-type(2)')
+                assert page.locator('#record-map .plan-strip').count() == 2
+                page.click('#record-map button')
+                assert page.locator('#record-map .plan-strip').count() == 1
+                page.fill('#coverage-query', '02471469')
+                page.click('#coverage-form button')
+                page.wait_for_selector('#record-map a[href$="02471469"]')
                 page.set_viewport_size({'width':320, 'height':810})
                 page.click('[data-example="Ozempic"]')
                 assert page.locator('#coverage-hits button').count() > 1

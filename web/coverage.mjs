@@ -110,11 +110,46 @@ function selectedUrl(din) {
   url.hash = 'provincial';
   return url;
 }
+let pinned = null;
+function recordMap(record, keys) {
+  const map = el('section');
+  map.id = 'record-map';
+  map.append(el('h3','Where does this DIN appear?'),
+    el('p','Each filled tile means we found at least one record, including restrictions and non-benefit entries. A dash means no match in that capture. Check the dated plan details for eligibility.'));
+  const row = (item, active) => {
+    const heading = el('strong', (active ? 'Selected' : 'Pinned') + ' · ' + item.brand + ' · ' + item.din);
+    const strip = el('div');
+    strip.className = 'plan-strip';
+    for (const key of keys) {
+      const found = key === 'on' ? Boolean(item.on) : Boolean(item[key]?.length);
+      const tile = el(active ? 'a' : 'span');
+      tile.className = found ? 'record-found' : 'record-absent';
+      if (active) tile.href = '#plan-' + key;
+      tile.append(el('strong',key.toUpperCase()),el('span',found ? 'Found' : '—'));
+      tile.setAttribute('aria-label', key.toUpperCase() + (found ? ' record found' : ' no captured match'));
+      strip.append(tile);
+    }
+    map.append(heading,strip);
+  };
+  if (pinned && pinned.din !== record.din) row(pinned,false);
+  row(record,true);
+  const toggle = el('button',pinned ? 'Clear pinned DIN' : 'Pin DIN to compare');
+  toggle.type = 'button';
+  toggle.onclick = () => {
+    pinned = pinned ? null : record;
+    map.replaceWith(recordMap(record,keys));
+    $(pinned ? '#coverage-query' : '#record-map button').focus();
+  };
+  map.append(toggle,el('p',pinned ? 'Pinned in this tab. Choose another provincial result to compare. Copied links and exports contain the selected DIN only.' : 'Pin this row, then look up another DIN to put their records in the same chart.'));
+  link(map,'Look for DIN ' + record.din + ' in Shortage Diary','/shortagediary/#din=' + record.din);
+  return map;
+}
 function noMatch(query) {
   generation++;
   selection(null);
   $('#coverage-hits').replaceChildren();
   $('#coverage-result').replaceChildren(el('p', 'No matched DIN in the captured formularies. Check official sources; this is not a coverage decision.'));
+  if (/^\d{8}$/.test(query)) link($('#coverage-result'),'Look for this DIN in Shortage Diary','/shortagediary/#din=' + query);
   $('#coverage-message').textContent = 'No captured match.';
   $('#coverage-query').value = query;
 }
@@ -132,15 +167,10 @@ async function show(din, updateLocation=true) {
     grid.className = 'grid thirds';
     grid.append(bcPanel(record.bc), extraPanel('sk', 'Saskatchewan', record.sk || []), onPanel(record.on),
       extraPanel('nb', 'New Brunswick', record.nb || []), nsPanel(record.ns || []));
-    const jumps = el('p', 'Jump to a plan · ');
     const keys = ['bc','sk','on','nb','ns'];
     Array.from(grid.children).forEach((panel,i) => {
-      const key = keys[i];
-      panel.id = 'plan-' + key;
+      panel.id = 'plan-' + keys[i];
       panel.tabIndex = -1;
-      if (i) jumps.append(' · ');
-      const found = key === 'on' ? record.on : record[key]?.length;
-      link(jumps, key.toUpperCase() + (found ? ' record' : ' no match'), '#'+panel.id);
     });
     const transfer = el('button', 'Use DIN ' + din + ' in the Health Canada search');
     transfer.type = 'button';
@@ -151,7 +181,7 @@ async function show(din, updateLocation=true) {
       $('#federal').scrollIntoView();
       $('#query').focus({preventScroll:true});
     };
-    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), transfer, jumps, grid);
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), recordMap(record,keys), transfer, grid);
     if (updateLocation) history.replaceState(null, '', selectedUrl(din));
     $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
     $('#coverage-query').value = din;

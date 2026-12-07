@@ -14,3 +14,12 @@
 #federal{scroll-margin-top:1rem}
 @media(max-width:600px){.hero .intro{font-size:1rem;line-height:1.45}.lookup-links{gap:0 1rem}#coverage-form input{min-width:0;flex:1 1 100%}.examples{gap:.25rem .7rem}}
 @media(max-width:600px){main:has(.lookup-links){padding-top:0}.hero:has(.lookup-links){padding-bottom:.35rem;margin-bottom:.65rem}.lookup-links{column-gap:1rem}.lookup-links a{font-size:.94rem}#provincial h2{margin-bottom:.5rem}#provincial>p:first-of-type{margin:.5rem 0}#coverage-form label{margin:.4rem 0 0}}
+
+#record-map{padding:1rem;margin:1rem 0;background:#fff;color:#142f39;border:1px solid #a7bdc0;border-radius:8px;overflow-wrap:anywhere}
+#record-map h3{margin-top:0}
+.plan-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(2px,1vw,10px);margin:.4rem 0 1rem}
+.plan-strip>*{display:grid;text-align:center;align-content:center;gap:.2rem;min-height:4.5rem;border:1px solid #546f76;border-radius:4px;line-height:1.25}
+.plan-strip .record-found{background:#075466;color:#fff}
+.plan-strip .record-absent{background:#eef1ee;color:#1e3641;border-style:dashed}
+.plan-strip a:focus-visible{outline:3px solid #ac4700;outline-offset:2px}
+@media(max-width:520px){#record-map{padding:.5rem}.plan-strip span{font-size:.69rem}.plan-strip strong{font-size:.85rem}}
