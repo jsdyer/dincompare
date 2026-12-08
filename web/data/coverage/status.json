@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T14:43:18.376209+00:00",
-  "bc_checked_at": "2026-12-04T14:43:18.376209+00:00",
+  "checked_at": "2026-12-08T12:36:37.711787+00:00",
+  "bc_checked_at": "2026-12-08T12:36:37.711787+00:00",
   "on_checked_at": "2026-11-29T16:58:37.037591+00:00",
   "record_count": 39776,
   "bc_edition": "2026-11-17",
@@ -9,7 +9,7 @@
   "on_dins": 8421,
   "bc_non_din_rows_excluded": 25119,
   "on_non_dins_excluded": 322,
-  "dpd_product_count": 58509,
+  "dpd_product_count": 58512,
   "bc_sha256": "b714e91180e4cbe5248a4db5dbd5f08aec2d2b40f49938f536d2622e4367c789",
   "on_prefixes": "a\u2013z, 0\u20139",
   "on_results_sha256": [
