@@ -20628,7 +20628,7 @@
    }
   ],
   "brand": "BIVALIRUDIN FOR INJECTION",
-  "company": "JUNO PHARMACEUTICALS CORP.",
+  "company": "JUNO PHARMA CANADA INC.",
   "din": "02511452",
   "drug_code": 100065,
   "on": null
@@ -24930,6 +24930,34 @@
   "company": "APOTEX INC",
   "din": "02514672",
   "drug_code": 100398,
+  "on": null
+ },
+ "02514680": {
+  "bc": [
+   {
+    "brand": "Sandoz-Linagliptin 5 Mg Tablet",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LINAGLIPTIN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "SANDOZ LINAGLIPTIN",
+  "company": "SANDOZ CANADA INCORPORATED",
+  "din": "02514680",
+  "drug_code": 100399,
   "on": null
  },
  "02514702": {
@@ -61067,7 +61095,7 @@
    }
   ],
   "brand": "ALLERGY RELIEF LIQUID GELS",
-  "company": "JUNO OTC INC",
+  "company": "LSL MEDPLUS INC",
   "din": "02528738",
   "drug_code": 101792,
   "on": null
@@ -63451,7 +63479,7 @@
   "bc": [
    {
     "brand": "Bimatoprost Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -63470,7 +63498,7 @@
    },
    {
     "brand": "Bimatoprost Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -63489,7 +63517,7 @@
    },
    {
     "brand": "Bimatoprost Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -63508,7 +63536,7 @@
    },
    {
     "brand": "Bimatoprost Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -63527,7 +63555,7 @@
    },
    {
     "brand": "Bimatoprost Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -70136,6 +70164,34 @@
    "url": "https://www.formulary.health.gov.on.ca/formulary/detail.xhtml?drugId=02532220"
   }
  },
+ "02532239": {
+  "bc": [
+   {
+    "brand": "Riva-Linagliptin 5 Mg Tablet",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LINAGLIPTIN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA-LINAGLIPTIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02532239",
+  "drug_code": 102125,
+  "on": null
+ },
  "02532247": {
   "bc": [
    {
@@ -76518,6 +76574,34 @@
    "therapeutic_notes": "YES",
    "url": "https://www.formulary.health.gov.on.ca/formulary/detail.xhtml?drugId=02534738"
   }
+ },
+ "02534770": {
+  "bc": [
+   {
+    "brand": "Apo-Linagliptin 5 Mg Tablet",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LINAGLIPTIN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "APO-LINAGLIPTIN",
+  "company": "APOTEX INC",
+  "din": "02534770",
+  "drug_code": 102367,
+  "on": null
  },
  "02534789": {
   "bc": [
@@ -100358,8 +100442,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543753",
   "drug_code": 103220,
   "on": null
@@ -100386,8 +100470,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543761",
   "drug_code": 103221,
   "on": null
@@ -100414,8 +100498,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543788",
   "drug_code": 103225,
   "on": null
@@ -100442,8 +100526,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543796",
   "drug_code": 103223,
   "on": null
@@ -100470,8 +100554,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543818",
   "drug_code": 103224,
   "on": null
@@ -100498,8 +100582,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-LENALIDOMIDE",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-LENALIDOMIDE",
+  "company": "AURO PHARMA INC",
   "din": "02543826",
   "drug_code": 103222,
   "on": null
@@ -110448,7 +110532,7 @@
  "02546736": {
   "bc": [
    {
-    "brand": "Cyclophosphamide For Injection Usp",
+    "brand": "Cyclophosphamide For Injection",
     "effective": "20240508",
     "end": "40001230",
     "form": "VIAL",
@@ -110476,7 +110560,7 @@
  "02546744": {
   "bc": [
    {
-    "brand": "Cyclophosphamide For Injection Usp",
+    "brand": "Cyclophosphamide For Injection",
     "effective": "20240508",
     "end": "40001230",
     "form": "VIAL",
@@ -123443,7 +123527,7 @@
   "bc": [
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123462,7 +123546,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123481,7 +123565,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123500,7 +123584,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123519,7 +123603,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123538,7 +123622,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123557,7 +123641,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 20 MG TA",
@@ -123592,7 +123676,7 @@
   "bc": [
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123611,7 +123695,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123630,7 +123714,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123649,7 +123733,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123668,7 +123752,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123687,7 +123771,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123706,7 +123790,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 40 MG TA",
@@ -123741,7 +123825,7 @@
   "bc": [
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123760,7 +123844,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123779,7 +123863,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123798,7 +123882,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123817,7 +123901,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123836,7 +123920,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -123855,7 +123939,7 @@
    },
    {
     "brand": "Prz-Propranolol",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "PROPRANOLOL HCL 80 MG TA",
@@ -124786,6 +124870,34 @@
   "company": "SERVIER CANADA INC",
   "din": "02551233",
   "drug_code": 103997,
+  "on": null
+ },
+ "02551241": {
+  "bc": [
+   {
+    "brand": "Auro-Linagliptin 5 Mg Tablet",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LINAGLIPTIN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AURO-LINAGLIPTIN",
+  "company": "AURO PHARMA INC",
+  "din": "02551241",
+  "drug_code": 103998,
   "on": null
  },
  "02551268": {
@@ -126829,8 +126941,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "TARO-METFORMIN XR",
-  "company": "TARO PHARMACEUTICALS INC",
+  "brand": "SPC-METFORMIN XR",
+  "company": "SUN PHARMA CANADA INC",
   "din": "02552027",
   "drug_code": 104072,
   "on": {
@@ -127867,8 +127979,8 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "EUGIA-HYDROXYUREA",
-  "company": "EUGIA PHARMA INC.",
+  "brand": "AURO-HYDROXYUREA",
+  "company": "AURO PHARMA INC",
   "din": "02552582",
   "drug_code": 104155,
   "on": null
@@ -127912,21 +128024,21 @@
   "bc": [
    {
     "brand": "Jamplyte + Bisacodyl",
-    "effective": "20250813",
-    "end": "20261117",
+    "effective": "20261118",
+    "end": "20261231",
     "form": "KIT",
     "generic": "BIS/SOD SULF,CHL,BICAR/KCL/PEG 5MGX3-140G YK",
     "lca": "",
     "limited_use": "N",
-    "listed": "19940101",
+    "listed": "20261118",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
-    "max_days_supply": "000",
+    "max_days_supply": "035",
     "max_period_quantity": "00000000.0",
     "pay_generic": "N",
     "period_days": "00000",
-    "plan": "NB",
-    "plan_description": "Non-Benefit",
+    "plan": "W",
+    "plan_description": "First Nations Health Benefits",
     "quantity_limit": "00000000"
    }
   ],
@@ -128726,7 +128838,7 @@
   "bc": [
    {
     "brand": "Jornay Pm",
-    "effective": "20251114",
+    "effective": "20261126",
     "end": "40001230",
     "form": "CPDR ER SP",
     "generic": "METHYLPHENIDATE HCL 100 MG WK",
@@ -128754,7 +128866,7 @@
   "bc": [
    {
     "brand": "Jornay Pm",
-    "effective": "20251114",
+    "effective": "20261126",
     "end": "40001230",
     "form": "CPDR ER SP",
     "generic": "METHYLPHENIDATE HCL 80 MG WK",
@@ -128782,7 +128894,7 @@
   "bc": [
    {
     "brand": "Jornay Pm",
-    "effective": "20251114",
+    "effective": "20261126",
     "end": "40001230",
     "form": "CPDR ER SP",
     "generic": "METHYLPHENIDATE HCL 60 MG WK",
@@ -128810,7 +128922,7 @@
   "bc": [
    {
     "brand": "Jornay Pm",
-    "effective": "20251114",
+    "effective": "20261126",
     "end": "40001230",
     "form": "CPDR ER SP",
     "generic": "METHYLPHENIDATE HCL 40 MG WK",
@@ -128838,7 +128950,7 @@
   "bc": [
    {
     "brand": "Jornay Pm",
-    "effective": "20251114",
+    "effective": "20261126",
     "end": "40001230",
     "form": "CPDR ER SP",
     "generic": "METHYLPHENIDATE HCL 20 MG WK",
@@ -133554,7 +133666,7 @@
    {
     "brand": "Solufy",
     "effective": "20251121",
-    "end": "40001230",
+    "end": "20261201",
     "form": "SOLUTION",
     "generic": "ARIPIPRAZOLE 1 MG/ML SJ",
     "lca": "",
@@ -140529,7 +140641,7 @@
   "bc": [
    {
     "brand": "Longavo",
-    "effective": "20250723",
+    "effective": "20261125",
     "end": "40001230",
     "form": "SUSER SYR",
     "generic": "RISPERIDONE 50 MG/0.14 VP",
@@ -140557,7 +140669,7 @@
   "bc": [
    {
     "brand": "Longavo",
-    "effective": "20250723",
+    "effective": "20261125",
     "end": "40001230",
     "form": "SUSER SYR",
     "generic": "RISPERIDONE 75 MG/0.21 VP",
@@ -140585,7 +140697,7 @@
   "bc": [
    {
     "brand": "Longavo",
-    "effective": "20250723",
+    "effective": "20261125",
     "end": "40001230",
     "form": "SUSER SYR",
     "generic": "RISPERIDONE 100MG/0.28 VP",
@@ -140613,7 +140725,7 @@
   "bc": [
    {
     "brand": "Longavo",
-    "effective": "20250723",
+    "effective": "20261125",
     "end": "40001230",
     "form": "SUSER SYR",
     "generic": "RISPERIDONE 125MG/0.35 VP",
@@ -141786,7 +141898,7 @@
  "02558998": {
   "bc": [
    {
-    "brand": "Nuvaxovid Xfg 5 Mcg/0.5 Ml Syr",
+    "brand": "Nuvaxovid",
     "effective": "20261111",
     "end": "40001230",
     "form": "SYRINGE",
@@ -145149,11 +145261,11 @@
  "02560100": {
   "bc": [
    {
-    "brand": "Sodium Chloride Injection Usp, 0.9% W/V 9mg/Ml",
-    "effective": "20261103",
+    "brand": "Sodium Chloride Injection Usp, 0.9% W/V",
+    "effective": "20261118",
     "end": "40001230",
-    "form": "",
-    "generic": "Unknown Generic Drug",
+    "form": "AMPUL",
+    "generic": "0.9 % SODIUM CHLORIDE 0.9 % HH",
     "lca": "",
     "limited_use": "N",
     "listed": "19940101",
@@ -153545,7 +153657,7 @@
   "bc": [
    {
     "brand": "Nemluvio",
-    "effective": "20261113",
+    "effective": "20261128",
     "end": "40001230",
     "form": "PEN INJCTR",
     "generic": "NEMOLIZUMAB 30 MG IN",
@@ -156974,7 +157086,7 @@
   "bc": [
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -156993,7 +157105,7 @@
    },
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -157012,7 +157124,7 @@
    },
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -157031,7 +157143,7 @@
    },
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -157050,7 +157162,7 @@
    },
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -157069,7 +157181,7 @@
    },
    {
     "brand": "Taro-Sodium Fusidate",
-    "effective": "20260806",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -157412,7 +157524,7 @@
   "bc": [
    {
     "brand": "Jamp Bimatoprost Solution Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -157431,7 +157543,7 @@
    },
    {
     "brand": "Jamp Bimatoprost Solution Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -157450,7 +157562,7 @@
    },
    {
     "brand": "Jamp Bimatoprost Solution Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -157469,7 +157581,7 @@
    },
    {
     "brand": "Jamp Bimatoprost Solution Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -157488,7 +157600,7 @@
    },
    {
     "brand": "Jamp Bimatoprost Solution Rc",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -159097,12 +159209,40 @@
   "drug_code": 106902,
   "on": null
  },
+ "02566532": {
+  "bc": [
+   {
+    "brand": "Steqeyma 45 Mg / 0.5 Ml Single-Use Prefilled Pen",
+    "effective": "20261201",
+    "end": "20261201",
+    "form": "",
+    "generic": "Unknown Generic Drug",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "STEQEYMA",
+  "company": "CELLTRION INC.",
+  "din": "02566532",
+  "drug_code": 106903,
+  "on": null
+ },
  "02566540": {
   "bc": [
    {
     "brand": "Steqeyma",
     "effective": "20260812",
-    "end": "40001230",
+    "end": "20261201",
     "form": "PEN INJCTR",
     "generic": "USTEKINUMAB 90 MG/ML IJ",
     "lca": "",
@@ -160733,7 +160873,27 @@
   "on": null
  },
  "02567660": {
-  "bc": [],
+  "bc": [
+   {
+    "brand": "Conexxence",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "SYRINGE",
+    "generic": "DENOSUMAB 60 MG/ML HQ",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
   "brand": "CONEXXENCE",
   "company": "FRESENIUS KABI CANADA LTD",
   "din": "02567660",
@@ -160748,8 +160908,56 @@
    "url": "https://www.formulary.health.gov.on.ca/formulary/detail.xhtml?drugId=02567660"
   }
  },
+ "02567679": {
+  "bc": [
+   {
+    "brand": "Bomyntra",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "VIAL",
+    "generic": "DENOSUMAB 120 MG/1.7 HV",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BOMYNTRA",
+  "company": "FRESENIUS KABI CANADA LTD",
+  "din": "02567679",
+  "drug_code": 107006,
+  "on": null
+ },
  "02567687": {
-  "bc": [],
+  "bc": [
+   {
+    "brand": "Bomyntra",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "SYRINGE",
+    "generic": "DENOSUMAB 120 MG/1.7 HQ",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
   "brand": "BOMYNTRA",
   "company": "FRESENIUS KABI CANADA LTD",
   "din": "02567687",
@@ -161561,6 +161769,34 @@
   "company": "SANIS HEALTH INC",
   "din": "02568128",
   "drug_code": 107046,
+  "on": null
+ },
+ "02568187": {
+  "bc": [
+   {
+    "brand": "Reddy-Linagliptin 5 Mg Tablet",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LINAGLIPTIN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "REDDY-LINAGLIPTIN",
+  "company": "DR REDDY'S LABORATORIES LTD",
+  "din": "02568187",
+  "drug_code": 107052,
   "on": null
  },
  "02568314": {
@@ -165254,6 +165490,34 @@
   "drug_code": 107286,
   "on": null
  },
+ "02570750": {
+  "bc": [
+   {
+    "brand": "Qosequ",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "SYRINGE",
+    "generic": "DENOSUMAB 60 MG/ML HQ",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "QOSEQU",
+  "company": "MANTRA PHARMA INC",
+  "din": "02570750",
+  "drug_code": 107287,
+  "on": null
+ },
  "02570769": {
   "bc": [
    {
@@ -165532,6 +165796,62 @@
   "company": "ACCEL PHARMA INC",
   "din": "02571021",
   "drug_code": 107312,
+  "on": null
+ },
+ "02571048": {
+  "bc": [
+   {
+    "brand": "Jamp Elagolix",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ELAGOLIX SODIUM 150 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP ELAGOLIX",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02571048",
+  "drug_code": 107313,
+  "on": null
+ },
+ "02571056": {
+  "bc": [
+   {
+    "brand": "Jamp Elagolix",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ELAGOLIX SODIUM 200 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP ELAGOLIX",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02571056",
+  "drug_code": 107314,
   "on": null
  },
  "02571072": {
@@ -166654,6 +166974,34 @@
   "drug_code": 107376,
   "on": null
  },
+ "02571749": {
+  "bc": [
+   {
+    "brand": "Actifemme Ld",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ESTRADIOL/NORETHINDRONE ACET 0.5-0.1 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "ACTIFEMME LD",
+  "company": "NOVAST LABORATORIES LTD.",
+  "din": "02571749",
+  "drug_code": 107377,
+  "on": null
+ },
  "02571854": {
   "bc": [
    {
@@ -166960,6 +167308,1518 @@
   "company": "PHARMASCIENCE INC",
   "din": "02572087",
   "drug_code": 107407,
+  "on": null
+ },
+ "02572141": {
+  "bc": [
+   {
+    "brand": "Pro-Naproxen Ec",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET DR",
+    "generic": "NAPROXEN 250 MG TE",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PRO-NAPROXEN EC",
+  "company": "PRO DOC LIMITEE",
+  "din": "02572141",
+  "drug_code": 107413,
+  "on": null
+ },
+ "02572168": {
+  "bc": [
+   {
+    "brand": "Pro-Naproxen Ec",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET DR",
+    "generic": "NAPROXEN 375 MG TE",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PRO-NAPROXEN EC",
+  "company": "PRO DOC LIMITEE",
+  "din": "02572168",
+  "drug_code": 107414,
+  "on": null
+ },
+ "02572176": {
+  "bc": [
+   {
+    "brand": "Pro-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 250 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PRO-NAPROXEN",
+  "company": "PRO DOC LIMITEE",
+  "din": "02572176",
+  "drug_code": 107415,
+  "on": null
+ },
+ "02572184": {
+  "bc": [
+   {
+    "brand": "Pro-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 375 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PRO-NAPROXEN",
+  "company": "PRO DOC LIMITEE",
+  "din": "02572184",
+  "drug_code": 107416,
+  "on": null
+ },
+ "02572192": {
+  "bc": [
+   {
+    "brand": "Pro-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 500 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PRO-NAPROXEN",
+  "company": "PRO DOC LIMITEE",
+  "din": "02572192",
+  "drug_code": 107417,
+  "on": null
+ },
+ "02572222": {
+  "bc": [
+   {
+    "brand": "Bilastine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BILASTINE 20 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BILASTINE",
+  "company": "SANIS HEALTH INC",
+  "din": "02572222",
+  "drug_code": 107420,
+  "on": null
+ },
+ "02572249": {
+  "bc": [
+   {
+    "brand": "Auro-Mycophenolic Acid",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET DR",
+    "generic": "MYCOPHENOLATE SODIUM 360 MG TE",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AURO-MYCOPHENOLIC ACID",
+  "company": "AURO PHARMA INC",
+  "din": "02572249",
+  "drug_code": 107422,
+  "on": null
+ },
+ "02572273": {
+  "bc": [
+   {
+    "brand": "Gln-Metformin Xr",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABERGR24H",
+    "generic": "METFORMIN HCL 1000 MG GT",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "GLN-METFORMIN XR",
+  "company": "GLENMARK PHARMACEUTICALS CANADA INC.",
+  "din": "02572273",
+  "drug_code": 107425,
+  "on": null
+ },
+ "02572354": {
+  "bc": [
+   {
+    "brand": "Jascayd",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NERANDOMILAST 9 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JASCAYD",
+  "company": "BOEHRINGER INGELHEIM (CANADA) LTD LTEE",
+  "din": "02572354",
+  "drug_code": 107431,
+  "on": null
+ },
+ "02572362": {
+  "bc": [
+   {
+    "brand": "Jascayd",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NERANDOMILAST 18 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JASCAYD",
+  "company": "BOEHRINGER INGELHEIM (CANADA) LTD LTEE",
+  "din": "02572362",
+  "drug_code": 107432,
+  "on": null
+ },
+ "02572370": {
+  "bc": [
+   {
+    "brand": "Mint-Levodopa/Benserazide",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "BENSERAZIDE HCL/LEVODOPA 12.5-50 MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MINT-LEVODOPA/BENSERAZIDE",
+  "company": "MINT PHARMACEUTICALS INC",
+  "din": "02572370",
+  "drug_code": 107433,
+  "on": null
+ },
+ "02572389": {
+  "bc": [
+   {
+    "brand": "Mint-Levodopa/Benserazide",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "BENSERAZIDE HCL/LEVODOPA 25MG-100MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MINT-LEVODOPA/BENSERAZIDE",
+  "company": "MINT PHARMACEUTICALS INC",
+  "din": "02572389",
+  "drug_code": 107434,
+  "on": null
+ },
+ "02572397": {
+  "bc": [
+   {
+    "brand": "Mint-Levodopa/Benserazide",
+    "effective": "20261125",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "BENSERAZIDE HCL/LEVODOPA 50MG-200MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MINT-LEVODOPA/BENSERAZIDE",
+  "company": "MINT PHARMACEUTICALS INC",
+  "din": "02572397",
+  "drug_code": 107435,
+  "on": null
+ },
+ "02572419": {
+  "bc": [
+   {
+    "brand": "Riva Sitagliptin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOSPHATE 25 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA SITAGLIPTIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02572419",
+  "drug_code": 107437,
+  "on": null
+ },
+ "02572427": {
+  "bc": [
+   {
+    "brand": "Riva Sitagliptin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOSPHATE 50 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA SITAGLIPTIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02572427",
+  "drug_code": 107438,
+  "on": null
+ },
+ "02572435": {
+  "bc": [
+   {
+    "brand": "Riva Sitagliptin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOSPHATE 100 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA SITAGLIPTIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02572435",
+  "drug_code": 107439,
+  "on": null
+ },
+ "02572443": {
+  "bc": [
+   {
+    "brand": "Apl-Duloxetine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE DR",
+    "generic": "DULOXETINE HCL 30 MG CE",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "APL-DULOXETINE",
+  "company": "AJANTA PHARMA LIMITED",
+  "din": "02572443",
+  "drug_code": 107440,
+  "on": null
+ },
+ "02572478": {
+  "bc": [
+   {
+    "brand": "Ramipril Capsules",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "RAMIPRIL 2.5 MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RAMIPRIL CAPSULES",
+  "company": "SANIS HEALTH INC",
+  "din": "02572478",
+  "drug_code": 107442,
+  "on": null
+ },
+ "02572494": {
+  "bc": [
+   {
+    "brand": "Ag-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 250 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AG-NAPROXEN",
+  "company": "ANGITA PHARMA INC.",
+  "din": "02572494",
+  "drug_code": 107444,
+  "on": null
+ },
+ "02572508": {
+  "bc": [
+   {
+    "brand": "Ag-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 375 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AG-NAPROXEN",
+  "company": "ANGITA PHARMA INC.",
+  "din": "02572508",
+  "drug_code": 107445,
+  "on": null
+ },
+ "02572516": {
+  "bc": [
+   {
+    "brand": "Ag-Naproxen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "NAPROXEN 500 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AG-NAPROXEN",
+  "company": "ANGITA PHARMA INC.",
+  "din": "02572516",
+  "drug_code": 107446,
+  "on": null
+ },
+ "02572524": {
+  "bc": [
+   {
+    "brand": "Apl-Duloxetine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE DR",
+    "generic": "DULOXETINE HCL 60 MG CE",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "APL-DULOXETINE",
+  "company": "AJANTA PHARMA LIMITED",
+  "din": "02572524",
+  "drug_code": 107447,
+  "on": null
+ },
+ "02572532": {
+  "bc": [
+   {
+    "brand": "Jamp Ibuprofen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "IBUPROFEN 600 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP IBUPROFEN",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572532",
+  "drug_code": 107448,
+  "on": null
+ },
+ "02572559": {
+  "bc": [
+   {
+    "brand": "Bio-Ramipril",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "RAMIPRIL 1.25 MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BIO-RAMIPRIL",
+  "company": "BIOMED PHARMA",
+  "din": "02572559",
+  "drug_code": 107450,
+  "on": null
+ },
+ "02572567": {
+  "bc": [
+   {
+    "brand": "Bio-Ramipril",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "RAMIPRIL 15 MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BIO-RAMIPRIL",
+  "company": "BIOMED PHARMA",
+  "din": "02572567",
+  "drug_code": 107451,
+  "on": null
+ },
+ "02572591": {
+  "bc": [
+   {
+    "brand": "Jamp Eltrombopag",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ELTROMBOPAG OLAMINE 25 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP ELTROMBOPAG",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572591",
+  "drug_code": 107454,
+  "on": null
+ },
+ "02572605": {
+  "bc": [
+   {
+    "brand": "Jamp Eltrombopag",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ELTROMBOPAG OLAMINE 50 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP ELTROMBOPAG",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572605",
+  "drug_code": 107455,
+  "on": null
+ },
+ "02572613": {
+  "bc": [
+   {
+    "brand": "Rupatadine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "RUPATADINE FUMARATE 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RUPATADINE",
+  "company": "SANIS HEALTH INC",
+  "din": "02572613",
+  "drug_code": 107456,
+  "on": null
+ },
+ "02572621": {
+  "bc": [
+   {
+    "brand": "Jamp Cefixime",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "SUSP RECON",
+    "generic": "CEFIXIME 100 MG/5ML PD",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP CEFIXIME",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572621",
+  "drug_code": 107457,
+  "on": null
+ },
+ "02572648": {
+  "bc": [
+   {
+    "brand": "Mint-Zopiclone",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ZOPICLONE 3.75 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MINT-ZOPICLONE",
+  "company": "MINT PHARMACEUTICALS INC",
+  "din": "02572648",
+  "drug_code": 107458,
+  "on": null
+ },
+ "02572664": {
+  "bc": [
+   {
+    "brand": "Progesterone Capsules",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "CAPSULE",
+    "generic": "PROGESTERONE, MICRONIZED 100 MG CA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PROGESTERONE CAPSULES",
+  "company": "SANIS HEALTH INC",
+  "din": "02572664",
+  "drug_code": 107460,
+  "on": null
+ },
+ "02572672": {
+  "bc": [
+   {
+    "brand": "Amlodipine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AMLODIPINE BESYLATE 2.5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AMLODIPINE",
+  "company": "TEVA CANADA LIMITED",
+  "din": "02572672",
+  "drug_code": 107461,
+  "on": null
+ },
+ "02572680": {
+  "bc": [
+   {
+    "brand": "Amlodipine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AMLODIPINE BESYLATE 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AMLODIPINE",
+  "company": "TEVA CANADA LIMITED",
+  "din": "02572680",
+  "drug_code": 107462,
+  "on": null
+ },
+ "02572699": {
+  "bc": [
+   {
+    "brand": "Amlodipine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AMLODIPINE BESYLATE 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "AMLODIPINE",
+  "company": "TEVA CANADA LIMITED",
+  "din": "02572699",
+  "drug_code": 107463,
+  "on": null
+ },
+ "02572702": {
+  "bc": [
+   {
+    "brand": "Myqorzo",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AFICAMTEN 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MYQORZO",
+  "company": "CYTOKINETICS, INCORPORATED",
+  "din": "02572702",
+  "drug_code": 107464,
+  "on": null
+ },
+ "02572710": {
+  "bc": [
+   {
+    "brand": "Myqorzo",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AFICAMTEN 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MYQORZO",
+  "company": "CYTOKINETICS, INCORPORATED",
+  "din": "02572710",
+  "drug_code": 107465,
+  "on": null
+ },
+ "02572729": {
+  "bc": [
+   {
+    "brand": "Myqorzo",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AFICAMTEN 15 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MYQORZO",
+  "company": "CYTOKINETICS, INCORPORATED",
+  "din": "02572729",
+  "drug_code": 107466,
+  "on": null
+ },
+ "02572737": {
+  "bc": [
+   {
+    "brand": "Myqorzo",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "AFICAMTEN 20 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MYQORZO",
+  "company": "CYTOKINETICS, INCORPORATED",
+  "din": "02572737",
+  "drug_code": 107467,
+  "on": null
+ },
+ "02572788": {
+  "bc": [
+   {
+    "brand": "Bisoprolol Tablets",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BISOPROLOL FUMARATE 1.25 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BISOPROLOL TABLETS",
+  "company": "SANIS HEALTH INC",
+  "din": "02572788",
+  "drug_code": 107471,
+  "on": null
+ },
+ "02572796": {
+  "bc": [
+   {
+    "brand": "Bisoprolol Tablets",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BISOPROLOL FUMARATE 2.5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BISOPROLOL TABLETS",
+  "company": "SANIS HEALTH INC",
+  "din": "02572796",
+  "drug_code": 107472,
+  "on": null
+ },
+ "02572818": {
+  "bc": [
+   {
+    "brand": "Bisoprolol Tablets",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BISOPROLOL FUMARATE 5 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BISOPROLOL TABLETS",
+  "company": "SANIS HEALTH INC",
+  "din": "02572818",
+  "drug_code": 107473,
+  "on": null
+ },
+ "02572826": {
+  "bc": [
+   {
+    "brand": "Bisoprolol Tablets",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BISOPROLOL FUMARATE 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BISOPROLOL TABLETS",
+  "company": "SANIS HEALTH INC",
+  "din": "02572826",
+  "drug_code": 107474,
+  "on": null
+ },
+ "02572869": {
+  "bc": [
+   {
+    "brand": "Jamp Loxapine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LOXAPINE SUCCINATE 25 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP LOXAPINE",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572869",
+  "drug_code": 107478,
+  "on": null
+ },
+ "02572877": {
+  "bc": [
+   {
+    "brand": "Jamp Loxapine",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "LOXAPINE SUCCINATE 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "JAMP LOXAPINE",
+  "company": "JAMP PHARMA CORPORATION",
+  "din": "02572877",
+  "drug_code": 107479,
+  "on": null
+ },
+ "02572893": {
+  "bc": [
+   {
+    "brand": "Buspirone",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "BUSPIRONE HCL 10 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "BUSPIRONE",
+  "company": "SIVEM PHARMACEUTICALS ULC",
+  "din": "02572893",
+  "drug_code": 107481,
+  "on": null
+ },
+ "02572958": {
+  "bc": [
+   {
+    "brand": "Travoprost Z",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "DROPS",
+    "generic": "TRAVOPROST 0.004 % SO",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "TRAVOPROST Z",
+  "company": "MICRO LABS LIMITED",
+  "din": "02572958",
+  "drug_code": 107486,
+  "on": null
+ },
+ "02572974": {
+  "bc": [
+   {
+    "brand": "Mar-Glycopyrrolate",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "SOLUTION",
+    "generic": "GLYCOPYRRONIUM(GLYCOPYRROLATE) 1 MG/5 ML SJ",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "MAR-GLYCOPYRROLATE",
+  "company": "MARCAN PHARMACEUTICALS INC",
+  "din": "02572974",
+  "drug_code": 107488,
+  "on": null
+ },
+ "02572982": {
+  "bc": [
+   {
+    "brand": "Sandoz Cefixime",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "SUSP RECON",
+    "generic": "CEFIXIME 100 MG/5ML PD",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "SANDOZ CEFIXIME",
+  "company": "SANDOZ CANADA INCORPORATED",
+  "din": "02572982",
+  "drug_code": 107489,
+  "on": null
+ },
+ "02573008": {
+  "bc": [
+   {
+    "brand": "Riva-Sitagliptin-Metformin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOS/METFORMIN HCL 50MG-500MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA-SITAGLIPTIN-METFORMIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02573008",
+  "drug_code": 107491,
+  "on": null
+ },
+ "02573016": {
+  "bc": [
+   {
+    "brand": "Riva-Sitagliptin-Metformin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOS/METFORMIN HCL 50MG-850MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA-SITAGLIPTIN-METFORMIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02573016",
+  "drug_code": 107492,
+  "on": null
+ },
+ "02573024": {
+  "bc": [
+   {
+    "brand": "Riva-Sitagliptin-Metformin",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "SITAGLIPTIN PHOS/METFORMIN HCL 50-1000 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "RIVA-SITAGLIPTIN-METFORMIN",
+  "company": "LABORATOIRE RIVA INC.",
+  "din": "02573024",
+  "drug_code": 107493,
+  "on": null
+ },
+ "02573032": {
+  "bc": [
+   {
+    "brand": "Pms-Bupropion Xl",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TAB ER 24H",
+    "generic": "BUPROPION HCL 150 MG TI",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PMS-BUPROPION XL",
+  "company": "PHARMASCIENCE INC",
+  "din": "02573032",
+  "drug_code": 107494,
+  "on": null
+ },
+ "02573040": {
+  "bc": [
+   {
+    "brand": "Pms-Bupropion Xl",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TAB ER 24H",
+    "generic": "BUPROPION HCL 300 MG TI",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "PMS-BUPROPION XL",
+  "company": "PHARMASCIENCE INC",
+  "din": "02573040",
+  "drug_code": 107495,
+  "on": null
+ },
+ "02573067": {
+  "bc": [
+   {
+    "brand": "Acetaminophen",
+    "effective": "20261118",
+    "end": "40001230",
+    "form": "TABLET",
+    "generic": "ACETAMINOPHEN 325 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "19940101",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "000",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
+    "quantity_limit": "00000000"
+   }
+  ],
+  "brand": "ACETAMINOPHEN",
+  "company": "SIVEM PHARMACEUTICALS ULC",
+  "din": "02573067",
+  "drug_code": 107497,
   "on": null
  }
 }

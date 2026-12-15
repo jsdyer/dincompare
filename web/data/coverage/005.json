@@ -9115,7 +9115,7 @@
   "bc": [
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -9134,7 +9134,7 @@
    },
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -9153,7 +9153,7 @@
    },
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -9172,7 +9172,7 @@
    },
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -9191,7 +9191,7 @@
    },
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -9210,7 +9210,7 @@
    },
    {
     "brand": "Apo-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -12239,7 +12239,26 @@
   "bc": [
    {
     "brand": "Asa 325mg",
-    "effective": "20260715",
+    "effective": "20261120",
+    "end": "20261231",
+    "form": "TABLET",
+    "generic": "ACETYLSALICYLIC ACID 325 MG TA",
+    "lca": "",
+    "limited_use": "N",
+    "listed": "20180129",
+    "max_annual_quantity": "00000000.0",
+    "max_daily_quantity": "00000000.0",
+    "max_days_supply": "100",
+    "max_period_quantity": "00000000.0",
+    "pay_generic": "N",
+    "period_days": "00000",
+    "plan": "B",
+    "plan_description": "Licensed Residential Care Facilities",
+    "quantity_limit": "99999999"
+   },
+   {
+    "brand": "Asa 325mg",
+    "effective": "20261120",
     "end": "20261231",
     "form": "TABLET",
     "generic": "ACETYLSALICYLIC ACID 325 MG TA",
@@ -25165,7 +25184,7 @@
   "bc": [
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -25184,7 +25203,7 @@
    },
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -25203,7 +25222,7 @@
    },
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -25222,7 +25241,7 @@
    },
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -25241,7 +25260,7 @@
    },
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -25260,7 +25279,7 @@
    },
    {
     "brand": "Teva-Naproxen",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "NAPROXEN 250 MG TA",
@@ -35219,7 +35238,7 @@
   "bc": [
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -35238,7 +35257,7 @@
    },
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -35257,7 +35276,7 @@
    },
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -35276,7 +35295,7 @@
    },
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -35295,7 +35314,7 @@
    },
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",
@@ -35314,7 +35333,7 @@
    },
    {
     "brand": "Fucidin Ointment 2%",
-    "effective": "20261006",
+    "effective": "20261119",
     "end": "20261231",
     "form": "OINT. (G)",
     "generic": "FUSIDATE SODIUM 2 % OA",

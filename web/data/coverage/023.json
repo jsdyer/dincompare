@@ -23693,7 +23693,7 @@
  "02311216": {
   "bc": [
    {
-    "brand": "Pro-Quinine - 200",
+    "brand": "Pro-Quinine",
     "effective": "20120828",
     "end": "40001230",
     "form": "CAPSULE",
@@ -23721,7 +23721,7 @@
  "02311224": {
   "bc": [
    {
-    "brand": "Pro-Quinine - 300",
+    "brand": "Pro-Quinine",
     "effective": "20120828",
     "end": "40001230",
     "form": "CAPSULE",
@@ -34182,18 +34182,18 @@
   "bc": [
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "B",
     "plan_description": "Licensed Residential Care Facilities",
@@ -34201,18 +34201,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "C",
     "plan_description": "Income Assistance",
@@ -34220,18 +34220,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "F",
     "plan_description": "At Home Program",
@@ -34239,18 +34239,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "I",
     "plan_description": "Fair PharmaCare",
@@ -34258,18 +34258,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "035",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "P",
     "plan_description": "Palliative Care",
@@ -34277,18 +34277,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 10 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "W",
     "plan_description": "First Nations Health Benefits",
@@ -47984,7 +47984,7 @@
   "bc": [
    {
     "brand": "Lumigan Rc",
-    "effective": "20260801",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -48003,7 +48003,7 @@
    },
    {
     "brand": "Lumigan Rc",
-    "effective": "20260801",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -48022,7 +48022,7 @@
    },
    {
     "brand": "Lumigan Rc",
-    "effective": "20260801",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -48041,7 +48041,7 @@
    },
    {
     "brand": "Lumigan Rc",
-    "effective": "20260801",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -48060,7 +48060,7 @@
    },
    {
     "brand": "Lumigan Rc",
-    "effective": "20260801",
+    "effective": "20261119",
     "end": "20261231",
     "form": "DROPS",
     "generic": "BIMATOPROST 0.01 % SO",
@@ -116105,7 +116105,7 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "TARO-CLARITHROMYCIN",
+  "brand": "SPC-CLARITHROMYCIN",
   "company": "SUN PHARMA CANADA INC",
   "din": "02361426",
   "drug_code": 84648,
@@ -116236,7 +116236,7 @@
     "quantity_limit": "00000000"
    }
   ],
-  "brand": "TARO-CLARITHROMYCIN",
+  "brand": "SPC-CLARITHROMYCIN",
   "company": "SUN PHARMA CANADA INC",
   "din": "02361434",
   "drug_code": 84649,
@@ -154065,21 +154065,21 @@
   "bc": [
    {
     "brand": "Jamplyte",
-    "effective": "20250702",
-    "end": "40001230",
+    "effective": "20261118",
+    "end": "20261231",
     "form": "SOLN RECON",
     "generic": "PEG3350/SOD SULF,BICARB,CL/KCL 238.18G PI",
     "lca": "",
     "limited_use": "N",
-    "listed": "19940101",
+    "listed": "20261118",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
-    "max_days_supply": "000",
+    "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
     "pay_generic": "N",
     "period_days": "00000",
-    "plan": "NB",
-    "plan_description": "Non-Benefit",
+    "plan": "W",
+    "plan_description": "First Nations Health Benefits",
     "quantity_limit": "00000000"
    }
   ],
@@ -154859,18 +154859,18 @@
   "bc": [
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "B",
     "plan_description": "Licensed Residential Care Facilities",
@@ -154878,18 +154878,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "C",
     "plan_description": "Income Assistance",
@@ -154897,18 +154897,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "F",
     "plan_description": "At Home Program",
@@ -154916,18 +154916,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "I",
     "plan_description": "Fair PharmaCare",
@@ -154935,18 +154935,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "035",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "P",
     "plan_description": "Palliative Care",
@@ -154954,18 +154954,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 15 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "W",
     "plan_description": "First Nations Health Benefits",
@@ -154989,18 +154989,18 @@
   "bc": [
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "B",
     "plan_description": "Licensed Residential Care Facilities",
@@ -155008,18 +155008,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "C",
     "plan_description": "Income Assistance",
@@ -155027,18 +155027,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "F",
     "plan_description": "At Home Program",
@@ -155046,18 +155046,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "I",
     "plan_description": "Fair PharmaCare",
@@ -155065,18 +155065,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "035",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "P",
     "plan_description": "Palliative Care",
@@ -155084,18 +155084,18 @@
    },
    {
     "brand": "Xarelto",
-    "effective": "20260715",
+    "effective": "20261119",
     "end": "20261231",
     "form": "TABLET",
     "generic": "RIVAROXABAN 20 MG TA",
-    "lca": "P",
+    "lca": "",
     "limited_use": "N",
     "listed": "20231207",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
     "max_days_supply": "100",
     "max_period_quantity": "00000000.0",
-    "pay_generic": "Y",
+    "pay_generic": "N",
     "period_days": "00000",
     "plan": "W",
     "plan_description": "First Nations Health Benefits",
@@ -165729,7 +165729,7 @@
  "02382644": {
   "bc": [
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165748,7 +165748,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165767,7 +165767,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165786,7 +165786,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165805,7 +165805,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165840,7 +165840,7 @@
  "02382652": {
   "bc": [
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165859,7 +165859,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165878,7 +165878,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165897,7 +165897,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165916,7 +165916,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165951,7 +165951,7 @@
  "02382660": {
   "bc": [
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165970,7 +165970,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -165989,7 +165989,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166008,7 +166008,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166027,7 +166027,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166062,7 +166062,7 @@
  "02382679": {
   "bc": [
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166081,7 +166081,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166100,7 +166100,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166119,7 +166119,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -166138,7 +166138,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Rosuvastatin",
+    "brand": "Spc-Rosuvastatin",
     "effective": "20260715",
     "end": "20261231",
     "form": "TABLET",
@@ -185291,7 +185291,7 @@
  "02389754": {
   "bc": [
    {
-    "brand": "Taro-Mycophenolate",
+    "brand": "Spc-Mycophenolate",
     "effective": "20120801",
     "end": "40001230",
     "form": "TABLET",
@@ -187569,7 +187569,7 @@
  "02390442": {
   "bc": [
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187588,7 +187588,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187607,7 +187607,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187626,7 +187626,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187645,7 +187645,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187664,7 +187664,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187700,7 +187700,7 @@
  "02390450": {
   "bc": [
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187719,7 +187719,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187738,7 +187738,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187757,7 +187757,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187776,7 +187776,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
@@ -187795,7 +187795,7 @@
     "quantity_limit": "00000000"
    },
    {
-    "brand": "Taro-Clarithromycin",
+    "brand": "Spc-Clarithromycin For Oral Suspension",
     "effective": "20260715",
     "end": "20261231",
     "form": "SUSP RECON",
