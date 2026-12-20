@@ -1,0 +1,255 @@
+/* DIN Compare and the companion licence lookup share the same reference desk. */
+:root {
+  --ink:#2c2542;
+  --accent:#69284f;
+  --paper:#f6f4f7;
+  --muted:#564e66;
+  --line:#dcd4e3;
+  --spruce:#175a61;
+  --lavender:#eee6f6;
+  line-height:1.5;
+}
+body>header,body>footer,.reference {
+  max-width:78rem;
+  padding-inline:clamp(1rem,3.4vw,2.7rem);
+}
+body>header {
+  padding-block:.85rem;
+  align-items:center;
+  font-weight:660;
+}
+a {text-underline-offset:.18em}
+a:hover {text-decoration-thickness:.14em}
+:where(a,button,input,select,summary):focus-visible {
+  outline:3px solid #97470d;
+  outline-offset:3px;
+}
+input:focus,select:focus,button:focus-visible,a:focus-visible {outline-color:#97470d}
+input,select {border-color:#94899f}
+button {background:var(--accent);border-radius:.38rem}
+button:enabled:hover {background:#4d1d43;color:#fff}
+button.secondary {background:#fff}
+button:disabled {opacity:.68}
+h2,h3,h4 {line-height:1.2}
+h2 {font-size:clamp(1.45rem,2vw,1.8rem);margin:.15rem 0 .65rem}
+h3 {font-size:1.24rem}
+h4 {font-size:1.03rem}
+.reference {padding-top:0;overflow-wrap:anywhere}
+.reference .hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+  align-items:center;
+  background:linear-gradient(110deg,#f4ebf6,#eee1f0 74%,#f4dfdf);
+  border:1px solid #dfcfe4;
+  border-radius:.9rem .9rem 0 0;
+  padding:0;
+  margin:0;
+}
+.intro-copy {padding:clamp(1.15rem,2.3vw,1.95rem) 0 clamp(1.15rem,2.3vw,1.95rem) clamp(1rem,2.3vw,1.95rem)}
+.reference .eyebrow {
+  font-weight:760;
+  letter-spacing:.14em;
+  font-size:.77rem;
+  line-height:1.4;
+  margin:0;
+}
+.reference h1 {
+  font:700 clamp(2.65rem,5.4vw,4.65rem)/1.05 Georgia,"Times New Roman",serif;
+  letter-spacing:-.055em;
+  color:#422341;
+  margin:.25rem 0 .6rem;
+}
+.reference .intro {font-size:1.02rem;line-height:1.52;color:#3e354d;margin:0;max-width:63ch}
+.package,.botanical {height:100%;background:url(./package.svg) center/contain no-repeat}
+.reference .lookup-links {
+  display:grid;
+  grid-template-columns:1fr 1.35fr 1fr;
+  gap:0;
+  background:#422540;
+  border-radius:0 0 .85rem .85rem;
+  margin-bottom:1rem;
+}
+.lookup-links a {
+  display:flex;
+  gap:.57rem;
+  padding:.85rem;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-decoration:none;
+  text-align:center;
+  font-size:.97rem;
+  line-height:1.25;
+  border-right:1px solid #765271;
+}
+.lookup-links a:last-child {border:none}
+.licence {white-space:nowrap}
+.lookup-links svg {width:1.28rem;height:1.28rem;stroke:#ffcca4;fill:none;stroke-width:1.8;stroke-linecap:round;flex-shrink:0}
+.lookup-links a:hover,.lookup-links a:focus-visible {background:#633758;outline-offset:-4px;outline-color:#ffcca4;text-decoration:underline}
+.reference .panel {
+  border:1px solid var(--line);
+  border-radius:.75rem;
+  margin-bottom:1rem;
+  padding:clamp(1rem,2vw,1.6rem);
+}
+.plan-search {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.85fr);gap:2.2rem}
+.plan-search h2 {margin:0}
+.plan-search p {margin:.52rem 0 0;color:var(--muted)}
+.plan-search small {margin:.12rem 0 0;font-size:.88rem}
+#coverage-form {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:.42rem .55rem;
+}
+#coverage-form label {grid-column:1/-1;margin:0;font-size:.92rem}
+#coverage-form input {
+  min-width:0;
+  padding-left:2.7rem;
+  background:#fdfbf9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2369284f' stroke-width='2.25'%3E%3Ccircle cx='10' cy='10' r='7.4'/%3E%3Cpath d='M15.2 15.2l6 6'/%3E%3C/svg%3E") .72rem center/1.32rem no-repeat;
+  font-weight:650;
+  font-variant-numeric:tabular-nums;
+}
+#coverage-form :is(input,button) {min-height:3rem}
+.examples {gap:.25rem .35rem;margin:.52rem 0 .36rem;font-size:.9rem}
+.examples button,.selection-head button {
+  padding:.4rem .62rem;
+  font-size:.9rem;
+  text-decoration:none;
+  background:#f6eff7;
+  color:var(--accent);
+  border:1px solid #dfcde0;
+  font-weight:650;
+}
+.examples button:first-child {margin-left:.3rem}
+.editions {
+  border-block:1px solid var(--line);
+  padding:.77rem .15rem;
+  margin:1.1rem 0 .25rem;
+  color:#5d5269;
+}
+.editions summary {font-size:.885rem;font-weight:620}
+.selection-head {display:flex;gap:.25rem 1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:.72rem 0}
+#coverage-message {font-size:.93rem;margin:.25rem 0}
+#selection-menu {margin:0;gap:.38rem}
+#selection-menu button {background:#fff;border-color:#c8b9d0}
+#selection-menu button:hover {color:var(--ink);background:#f6eff7}
+#coverage-hits {margin:.85rem 0;gap:.6rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}
+#coverage-hits:empty {display:none}
+#coverage-hits button {background:var(--spruce);border-color:var(--spruce);font-variant-numeric:tabular-nums;line-height:1.4}
+#coverage-hits button:hover {background:#113d44}
+#coverage-result>h3 {margin:.98rem 0 .2rem;font-size:1.38rem}
+#coverage-result>h3+p {margin:0;color:var(--muted)}
+.record-overview {
+  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  margin:1rem 0;gap:1rem;
+}
+#record-map,.record-overview .shortage-box {
+  padding:clamp(.8rem,1.5vw,1.12rem);
+  margin:0;
+  border:1px solid #b5cdd1;
+  border-radius:.55rem;
+  background:#eff7f6;
+  color:#193f48;
+  font-size:.94rem;
+  scroll-margin-block-start:.7rem;
+}
+#record-map h3 {margin-bottom:.58rem}
+#record-map p,.shortage-box p {margin:.43rem 0 .72rem}
+#record-map button {background:var(--spruce);border-color:var(--spruce);padding:.5rem .85rem}
+#record-map button:hover {background:#0d4249}
+.plan-strip {gap:.48rem;margin-bottom:.78rem}
+.plan-strip>* {min-height:4rem;border-color:#689291;line-height:1.3}
+.plan-strip .record-found {background:#175a61}
+.plan-strip .record-absent {background:white}
+.plan-strip a:hover {outline:2px solid #193f48;outline-offset:2px}
+.plan-strip strong {font-size:1rem}
+.plan-strip span {font-size:.85rem}
+.record-overview .shortage-box {background:#fcf6ef;border-color:#e6d7c4;color:#493344}
+.shortage-box>strong {font-size:1.07rem}
+#coverage-result .thirds {align-items:start;gap:.94rem}
+#coverage-result article {
+  padding:1rem;
+  font-size:.93rem;
+  border-color:#d4c7d9;
+  border-top:4px solid #986790;
+  scroll-margin-block:.6rem;
+  border-radius:.35rem;
+}
+#coverage-result article:target {border-color:var(--accent);background:#fcf8fd}
+#coverage-result article h4 {margin:0 .6rem 0 0;display:inline-block;font-size:1.16rem;letter-spacing:-.025em}
+#coverage-result article p {margin:.5rem 0}
+#coverage-result details {border-block-start:1px solid var(--line);padding-top:.7rem}
+#coverage-result details summary {color:var(--accent)}
+#coverage-result li {margin-bottom:.2rem}
+.back,.more-guides>a {font-size:.91rem;font-weight:660}
+.panel>.back {display:inline-block;margin-bottom:.72rem}
+.more-guides {margin:1.25rem 0 .7rem;border-top:1px solid var(--line);padding-top:.7rem}
+.more-guides>a {display:inline-block;padding-block:.55rem}
+#provincial>ul {columns:18rem;column-gap:2rem;padding-inline-start:1.25rem}
+#provincial>ul li {break-inside:avoid;margin-block:.35rem}
+#coverage-sources {padding:.88rem 1rem;border-radius:.4rem;background:#f3eff7}
+.notice {background:#f6eae0;border-left-color:#b55138}
+.badge {font-weight:650;background:var(--lavender)}
+#comparison {max-width:100%}
+#comparison thead {background:#f1e9f5}
+#comparison td {min-width:13.5rem}
+#comparison th {min-width:8rem}
+#npn-form {display:grid;grid-template-columns:minmax(0,21rem) auto;align-items:end;justify-content:start;gap:.5rem}
+#npn-form label {grid-column:1/-1;margin:0}
+.natural .hero {margin-bottom:1rem;border-radius:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.natural h1 {font-size:clamp(2rem,4.6vw,3.7rem)}
+.botanical {background-image:url(./leaf.svg)}
+@media(max-width:62rem){
+  .plan-search {grid-template-columns:minmax(0,1fr);gap:.85rem}
+  .plan-search p {margin:.4rem 0 0}
+  .record-overview {grid-template-columns:minmax(0,1fr)}
+  #coverage-result .thirds {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lookup-links a {font-size:.89rem}
+}
+@media(max-width:47.5rem){
+  .reference .hero {grid-template-columns:minmax(0,1fr) minmax(8.6rem,36%);position:relative;padding:1rem;gap:.7rem .4rem}
+  .intro-copy {display:contents}
+  .reference .hero .intro {grid-row:3;grid-column:1/-1;line-height:1.42;font-size:.95rem}
+  .reference .hero .eyebrow {font-size:.68rem;letter-spacing:.09em;align-self:end}
+  .reference .hero h1 {font-size:clamp(1.9rem,6.5vw,2.75rem);margin:0;align-self:start}
+  .package,.botanical {grid-row:1/3;grid-column:2}
+  .lookup-links a {font-size:.88rem;padding:.66rem .42rem;gap:.28rem;flex-direction:column}
+  .lookup-links svg {width:1.1rem;height:1.1rem}
+  .reference .panel {padding:.9rem}
+  #coverage-result .thirds {grid-template-columns:minmax(0,1fr)}
+  .plan-strip {gap:.28rem}
+  #npn-form {grid-template-columns:minmax(0,1fr);justify-content:stretch}
+  .reference.natural .hero h1 {font-size:clamp(1.5rem,6vw,2rem);text-wrap:balance}
+  .natural .intro-copy cc-notice {grid-row:4;grid-column:1/-1}
+}
+@media(max-width:38rem){
+  .reference .hero {padding:.8rem;gap:.4rem .13rem}
+  .reference .lookup-links {margin-bottom:.75rem}
+  .lookup-links a {font-size:.82rem}
+  body>header {font-size:.83rem;padding-block:.65rem}
+  .plan-search {gap:.74rem}
+  .plan-search p,.plan-search small {font-size:.89rem}
+  #coverage-form {grid-template-columns:minmax(0,1fr)}
+  #coverage-form label {font-size:.875rem;line-height:1.32}
+  #coverage-form :is(input,button) {min-height:2.8rem;padding-block:.54rem}
+  .examples {column-gap:.22rem}
+  .examples button {padding:.49rem .43rem;font-size:.85rem}
+  .plan-strip span {font-size:.75rem}
+  .plan-strip strong {font-size:.9rem}
+  .selection-head button {font-size:.84rem}
+  .reference .grid {gap:.68rem}
+  #coverage-result .grid article {padding:.82rem}
+}
+@media(max-width:23rem){
+  .reference .hero {grid-template-columns:minmax(0,1fr) minmax(0,42%)}
+  .reference .hero .eyebrow {font-size:.62rem;letter-spacing:.045em}
+  .reference .hero h1 {font-size:1.8rem}
+  .examples {font-size:.78rem;column-gap:.2rem}
+  .examples button {font-size:.81rem;padding-inline:.32rem}
+  .plan-strip span {font-size:.69rem}
+  .plan-strip {gap:.15rem}
+}
+@media print {
+  .package,.botanical,.lookup-links,.actions,.back,.examples,#record-map button {display:none!important}
+  .reference .hero {display:block}
+}

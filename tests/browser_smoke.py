@@ -83,6 +83,12 @@ def main():
                 transfer = page.locator('#coverage-result button.secondary')
                 page.locator('a[href="#plan-nb"]').click()
                 assert page.url.endswith('#plan-nb')
+                page.locator('#plan-nb .back').click()
+                assert page.url.endswith('#record-map')
+                page.locator('#coverage-edit').click()
+                assert page.locator('#coverage-query:focus').count()==1
+                assert page.evaluate("document.activeElement.selectionEnd-document.activeElement.selectionStart")==8
+                assert not federal_requests
                 transfer.click()
                 assert page.locator('#query').input_value() == '02471469'
                 assert page.locator('#statusFilter').input_value() == ''
@@ -124,6 +130,7 @@ def main():
                 page.locator('#coverage-form button').click()
                 assert 'not a coverage decision' in page.locator('#coverage-result').inner_text()
                 assert page.locator('#coverage-export').is_disabled()
+                assert page.locator('#selection-menu').is_hidden()
                 fixtures = {
                     'drugproduct': [{'drug_code':2049,'drug_identification_number':'00326925','brand_name':'Example <img src=x onerror=alert(1)>','company_name':'Test company','class_name':'Human','last_update_date':'2026-01-01'}],
                     'activeingredient': [{'drug_code':2049,'ingredient_name':'TEST INGREDIENT','strength':'5','strength_unit':'MG'}],

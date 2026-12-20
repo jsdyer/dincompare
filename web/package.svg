@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" fill="none">
+  <defs>
+    <linearGradient id="glass"><stop stop-color="#235467"/><stop offset=".23" stop-color="#287a80"/><stop offset=".56" stop-color="#19928c"/><stop offset=".9" stop-color="#165865"/><stop offset="1" stop-color="#223951"/></linearGradient>
+    <linearGradient id="cap"><stop stop-color="#ddcedf"/><stop offset=".3" stop-color="#fffffd"/><stop offset=".7" stop-color="#f6ece5"/><stop offset="1" stop-color="#afa1be"/></linearGradient>
+    <pattern id="ribs" width="5" height="32" patternUnits="userSpaceOnUse"><path d="M2 0v32" stroke="#3f2b58" stroke-opacity=".24" stroke-width="2"/></pattern>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#826e95"/></pattern>
+    <pattern id="stock" width="7" height="24" patternUnits="userSpaceOnUse"><path d="M1 0v24M4 0v24" stroke="#45214e" stroke-width="1"/><path d="M6 0v24" stroke="#45214e" stroke-width="2"/></pattern>
+    <g id="blister">
+      <ellipse rx="16" ry="19" fill="#817392"/>
+      <ellipse cy="-2" rx="15" ry="18" fill="#eee1d8"/>
+      <g transform="rotate(-30)">
+        <rect x="-8" y="-17" width="16" height="29" rx="8" fill="#aa5263"/>
+        <rect x="-8" y="-19" width="16" height="29" rx="8" fill="#ffb19a"/>
+        <path d="M-8 -4v-7a8 8 0 0 1 16 0v7z" fill="#853b66"/>
+        <path d="M-4-10v4M-4-1v3" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+      </g>
+    </g>
+  </defs>
+  <ellipse cx="276" cy="225" rx="247" ry="15" fill="#bca9cc" opacity=".42"/>
+  <path d="M64 225Q24 154 96 92T225 50Q334 8 402 65T487 225" fill="#e4d4ed"/>
+  <circle cx="190" cy="134" r="94" fill="#fbe6b4"/>
+  <circle cx="403" cy="131" r="78" fill="url(#dots)"/>
+  <!-- Folded carton -->
+  <g stroke="#462f52" stroke-width="2" stroke-linejoin="round">
+    <path fill="#d2bdda" d="M244 33 277 19 432 35 402 52V213L244 198Z"/>
+    <path fill="#bda5ca" d="M402 52 432 35V197L402 213Z"/>
+    <path fill="#fcf8ef" d="M244 33 402 52V213L244 198Z"/>
+  </g>
+  <g transform="matrix(1 .11 0 1 245 34)">
+    <path fill="#7e315c" d="M0 0h156v36H0z"/>
+    <path fill="#efa27e" d="M0 36h156v8H0z"/>
+    <path fill="#e3acc2" d="M12 11h68v5H12zm0 10h50v5H12z"/>
+    <path fill="#78305a" d="M12 60h86v8H12zm0 16h63v6H12z"/>
+    <path fill="#309084" d="M12 94h135v4H12zm0 7h77v4H12z"/>
+    <path fill="url(#stock)" d="M92 127h55v22H92z"/>
+  </g>
+  <path d="M403 53 431 37V73L403 89Z" fill="#501d45"/>
+  <path d="M409 106 425 97M409 112 425 103M409 118 425 109M409 124 425 115" stroke="#826b98" stroke-width="2"/>
+  <!-- Ribbed bottle -->
+  <path d="M125 61h82v16q20 7 20 25v111q0 14-14 14h-94q-14 0-14-14V102q0-18 20-25Z" fill="url(#glass)" stroke="#2c344b" stroke-width="2"/>
+  <path d="M115 98q0-7 14-13M116 103v98" stroke="#91e2cf" stroke-width="6" stroke-linecap="round" opacity=".53"/>
+  <path d="M124 79h84" stroke="#2c344b" stroke-width="3"/>
+  <rect x="115" y="33" width="102" height="37" rx="7" fill="url(#cap)" stroke="#443152" stroke-width="2"/>
+  <rect x="118" y="36" width="96" height="30" fill="url(#ribs)" rx="4"/>
+  <path d="M106 106q59 7 120 0v90q-61 9-120 0Z" fill="url(#cap)"/>
+  <path d="M106 112q59 7 120 0v19q-58 9-120 0Z" fill="#813863"/>
+  <path d="M124 148h62m-62 9h78m-78 9h69m-69 15h34" stroke="#967795" stroke-width="4"/>
+  <path d="M112 217q53 8 107 0" stroke="#124357" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(25 144) rotate(-12)">
+    <rect width="84" height="97" rx="8" fill="#baacc9" stroke="#51335e" stroke-width="2"/>
+    <path d="M42 5v87M4 48h76" stroke="#f7eee6" stroke-dasharray="3 3" stroke-width="2"/>
+    <use href="#blister" x="21" y="25"/><use href="#blister" x="63" y="25"/>
+    <use href="#blister" x="21" y="72"/><use href="#blister" x="63" y="72"/>
+  </g>
+  <!-- Magnified label with the eight positions masked. -->
+  <g transform="translate(294 155)">
+    <path d="M53 36l75 44" stroke="#392947" stroke-width="21" stroke-linecap="round"/>
+    <path d="M75 49l50 29" stroke="#864672" stroke-width="11" stroke-linecap="round"/>
+    <circle r="73" fill="#30243f"/>
+    <circle r="68" fill="#ab88bf"/>
+    <circle r="63" fill="#fff9ed" stroke="#372847" stroke-width="3"/>
+    <path d="M-33-46q28-19 59-4" stroke="#f5bc7a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-44 27H44M-25 34H25" stroke="#d9adc0" stroke-width="3" stroke-linecap="round"/>
+    <text x="0" y="0" fill="#582347" font-family="Arial,sans-serif" font-size="38" text-anchor="middle" font-weight="800" letter-spacing="1">DIN</text>
+    <path d="M-42 14H45" stroke="#145e61" stroke-width="8" stroke-dasharray=".1 11.9" stroke-linecap="round"/>
+  </g>
+  <path d="M478 91v26m-13-13h26M74 48v36M56 66h36M64 56l20 20M64 76l20-20" stroke="#b96e86" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="449" cy="68" r="5" fill="#e48a63"/><circle cx="51" cy="114" r="6" fill="#799e94"/>
+  <path d="M470 138q3 25 22 28-20 3-22 28-3-25-22-28 21-4 22-28Z" fill="#8667a2"/>
+</svg>

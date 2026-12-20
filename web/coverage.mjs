@@ -101,6 +101,8 @@ function extraPanel(key, name, rows) {
 }
 function selection(record) {
   current = record;
+  const menu = $('#selection-menu');
+  if (menu) menu.hidden = !record;
   $('#coverage-copy').disabled = !record;
   $('#coverage-export').disabled = !record;
 }
@@ -115,6 +117,7 @@ let pinned = null;
 function recordMap(record, keys) {
   const map = el('section');
   map.id = 'record-map';
+  map.tabIndex = -1;
   map.append(el('h3','Where does this DIN appear?'),
     el('p','Each filled tile means we found at least one record, including restrictions and non-benefit entries. A dash means no match in that capture. Check the dated plan details for eligibility.'));
   const row = (item, active) => {
@@ -172,6 +175,10 @@ async function show(din, updateLocation=true) {
     Array.from(grid.children).forEach((panel,i) => {
       panel.id = 'plan-' + keys[i];
       panel.tabIndex = -1;
+      const back = el('a','All provinces ↑');
+      back.href = '#record-map';
+      back.className = 'back';
+      panel.querySelector('h4').after(back);
     });
     const transfer = el('button', 'Use DIN ' + din + ' in the Health Canada search');
     transfer.type = 'button';
@@ -182,7 +189,10 @@ async function show(din, updateLocation=true) {
       $('#federal').scrollIntoView();
       $('#query').focus({preventScroll:true});
     };
-    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), shortagePanel(din), recordMap(record,keys), transfer, grid);
+    const overview = el('div');
+    overview.className = 'record-overview';
+    overview.append(recordMap(record,keys), shortagePanel(din));
+    $('#coverage-result').replaceChildren(el('h3', record.brand + ' · DIN ' + din), el('p', record.company), overview, transfer, grid);
     if (updateLocation) history.replaceState(null, '', selectedUrl(din));
     $('#coverage-message').textContent = 'Showing the captured records for DIN ' + din + '.';
     $('#coverage-query').value = din;
@@ -227,6 +237,12 @@ $('#coverage-form').onsubmit = event => {
   }
   $('#coverage-message').textContent = hits.length ? hits.length + ' matching records shown. Select the exact product and DIN.' : 'No captured name match. Try the DIN or official source.';
 };
+$('#coverage-edit')?.addEventListener('click', () => {
+  const query = $('#coverage-query');
+  $('#provincial').scrollIntoView({block:'start'});
+  query.focus({preventScroll:true});
+  query.select();
+});
 $('#coverage-copy').onclick = async () => {
   if (!current) return;
   const url = selectedUrl(current.din);
