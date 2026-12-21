@@ -17780,21 +17780,21 @@
   "bc": [
    {
     "brand": "Atasol Tab 325mg",
-    "effective": "20260715",
-    "end": "20261231",
+    "effective": "20261206",
+    "end": "40001230",
     "form": "TABLET",
     "generic": "ACETAMINOPHEN 325 MG TA",
     "lca": "P",
     "limited_use": "N",
-    "listed": "20171001",
+    "listed": "19940101",
     "max_annual_quantity": "00000000.0",
     "max_daily_quantity": "00000000.0",
-    "max_days_supply": "035",
+    "max_days_supply": "000",
     "max_period_quantity": "00000000.0",
     "pay_generic": "Y",
     "period_days": "00000",
-    "plan": "P",
-    "plan_description": "Palliative Care",
+    "plan": "NB",
+    "plan_description": "Non-Benefit",
     "quantity_limit": "99999999"
    }
   ],
